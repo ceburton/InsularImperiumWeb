@@ -15804,7 +15804,7 @@ Down the hill the Grey was coming in off the sea. It rolled over the sea wall in
 
 A drum was beating in it. Marcus knew the drum: Kaeso's, a little slack in the head from the sea air. It climbed the avenue at a walk, and out of the mist behind it walked three men, the one in the middle bareheaded.
 
-At the turn of the night Marcus had sent the boy running from the foot of the last stair, down through the Spire and the town, to the beach and the *Answer*, with two words for her master and three for the man in her hold. Kaeso had run all the way. It showed in how he walked now, carefully, as if his legs might go somewhere without him.
+Before first light Marcus had sent word down the stair to the doors, and Kaeso had gone from there at a run through the town to the beach and the *Answer*, with two words for her master and three for the man in her hold. He had run all the way. It showed in how he walked now, carefully, as if his legs might go somewhere without him.
 
 Tiberius walked into the forecourt between Laenas and Pacuvius. His plate of the old pattern had gone dark all over, and he wore no helmet, and his short dark hair stood up at the crown as it always had, as if he had slept on it. His hands hung empty at his sides, long and grey, with the dark nails. The cohort's files made room for him, and closed again behind him.
 
@@ -16046,7 +16046,7 @@ Tiberius took it, and drew it a little way, and looked at the rust blistered up 
 
 "Yes," said Tiberius. He pushed the blade home. He did not look at the round of black sky over the Spire, and neither did Marcus. "I'll be at the doors, Highness."
 
-He walked to the doors, with Laenas and Pacuvius a pace behind him and Drusilla at his shoulder, stooping her head under the great leaves as they passed in, and sat down on the stair's bottom step and laid the sword across his knees. Drusilla stood beside him.
+He walked to the doors, with Laenas and Pacuvius a pace behind him and Drusilla at his shoulder, and sat down on the stair's bottom step and laid the sword across his knees. Drusilla stood beside him.
 
 Marcus went back to the middle banner, and knelt among the boots, and worked the oilskin out from under the pole's heel. It was cold now. He put it back inside his mail, and went up to the doors.
 
@@ -16076,11 +16076,11 @@ Marcus had been a soldier too long to climb a stair with a shut door at his back
 
 It was a bare room, and cold. There was a table with a lamp on it, unlit, and ink and a sand-box and a water-jug, and a window that looked down on the black walls of the academy, and the walls bare. Across the room a second door stood a little open, and cold breathed through the gap. Marcus crossed to it, and it swung in at a touch.
 
-The room beyond was colder than the study, colder than the stair. It was small, and lined with books, three walls of them from the floor up past his head, all of a size and bound alike in black, with the years on their spines in a clerk's small hand. The first of them, low down by the door, was older than the rest and bound in red. On the fourth wall a window looked down over the quay. Under it, facing the door, sat a man in a chair, and the lantern behind Marcus showed him.
+The room beyond was colder than the study, colder than the stair. It was small, and lined with books, three walls of them from the floor up past his head, all of a size and bound alike in black, with the years on their spines in a clerk's small hand. The first of them, low down by the door, was older than the rest, and bound in a red that had faded nearly to white. On the fourth wall a window looked down over the quay. Under it, facing the door, sat a man in a chair, and the lantern behind Marcus showed him.
 
 He was dressed for a hall: a long coat of good dark cloth, a little out of fashion, buttoned to the throat, and a ring on his hand. He had been shaved that day. His hands lay along the arms of the chair, and his eyes were open, and looked at the floor a little way in front of his feet. Across his brow ran the seam of writing, fine and old, gone pale as a scar goes. He did not look up when the door opened. He did not look up when they came in.
 
-By the door, on a stool, sat an old man in a quilted coat and mittens with a basin on his knees and a razor in his hand. He had been stropping it on his sleeve. He stopped when Marcus entered, and lifted his eyes to him without rising, and went on stropping it.
+By the door stood an old man in a quilted coat and mittens, with a basin on the stool beside him and a razor in his hand. He had been stropping it on the leather that hung from the end of a shelf. He stopped when Marcus entered, and lifted his eyes to him without bowing, and went on stropping it.
 
 On the wall beside the window two iron hooks stood out of the glass a little apart, at the height of a man's shoulder, empty.
 
@@ -16088,7 +16088,7 @@ The old man saw where Marcus was looking.
 
 "It was the old king's," he said. "He never used it either."
 
-Gaius had got as far as the door, and stopped there. Liora stood just inside it with her hands at her sides, looking at the man in the chair, at his face, as she looked at the dead when she was going to say their names; and she did not speak. Beside her Rusca had turned her head to the red book low on the wall by the door. She read its spine, and looked away from it.
+Gaius had got as far as the door, and stopped there. Liora stood just inside it with her hands at her sides, looking at the man in the chair, at his face, as she looked at the dead when she was going to say their names; and she did not speak. Beside her Rusca had turned her head to the faded book low on the wall by the door. She read its spine, and looked away from it.
 
 The man in the chair did not look up.
 
@@ -16268,7 +16268,7 @@ He went down alone, and no one tried to stop him.
 
 On Lucan's landing the boy was awake, sitting up under the lamp with the can beside him, and he watched Marcus step down out of the last stair and kept quiet. The study's door stood open. Beyond it, in the doorway of the cold room, Valeria stood with her back to the study and the Farrier grounded beside her, looking in. She heard him, and moved over a little to let him see past her, and did not turn her head.
 
-Lucan sat on the old servant's stool beside his brother's chair, with his hands in his lap. The servant stood against the wall of books by the door with the razor shut in his fist.
+Lucan had drawn the stool up beside his brother's chair, and sat on it with his hands in his lap. The servant stood against the wall of books by the door with the open razor in his fist.
 
 The man in the chair had lifted his head.
 

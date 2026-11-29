@@ -15238,7 +15238,7 @@ Alana closed the catalogue's burned door behind her, and it did not latch, and s
 
 The doors of the Spire stood open.
 
-He had known they would. Tiberius had said so at Bastion, by the Survey's lamp, with Alana on the floor at Marcus's back with her teeth set, and Rusca's lead racing after the dead man's words in the weather-book. Alana had read him the line again that day, in the lower square, as if one of them might have got it wrong. *Lucan leaves the stair open.* All the same he had thought there would be something across the doors at the last: a bar, or a chain, or a row of the dead with their clerk.
+He had known they would. Tiberius had said so at Bastion, by the Survey's lamp, with Alana on the floor at Marcus's back with her teeth set, and Rusca's lead racing after the dead man's words in the weather-book. *There are six anchors in it, and they hold the door at the top. One to a chamber, going up; the door is above the last.* Each had its keepers, he had said, and a guard inside the chamber, not on the stair. *Lucan leaves the stair open. He likes a procession.* Alana had read the lines over to Marcus again that day, in the lower square, as if one of them might have got it wrong. All the same he had thought there would be something across the doors at the last: a bar, or a chain, or a row of the dead with their clerk.
 
 There was nothing. The two leaves stood back against the face of the Spire on either side of the doorway, each taller than three men, and between them the stair climbed into the dark, broad and black and polished. The last of the sun lay across the bottom step, red, and reached no further.
 
@@ -15289,6 +15289,8 @@ Brokk knelt and made the end of the line fast round the foot of the stair's newe
 "And three?" said Gaius.
 
 "Three, I'm dead, and somebody else is pulling."
+
+That was what the line was for. Tiberius had said the rest of it too: *Break one and the ritualists will mend it inside the hour, if they're left alone. Break them all in one night, from the bottom up, or don't go in.* There was only the one stair, and every chamber opened off it. Pass one by and leave it whole, and its guard would be at their backs, between them and the way down. They would cut them one at a time, going up, and at every chamber Brokk would pull once, and the halls would come up behind them and stand over the cut anchor with their hammers, where no keeper could get at it to mend it. When the sixth was cut there would be nothing left holding the door at the top open, and whatever Lucan had built the Spire to let through it would stay on the far side.
 
 High above them the first landing's lamp burned in the dark of the well. Its light reached a little way down the steps toward them, and stopped.
 
@@ -15362,7 +15364,11 @@ Rufo struck once, short, from the shoulder, as he would have struck over a shiel
 
 "If we open it," said Liora, "he'll walk out. And keep walking."
 
-Rufo took his eyes off the door.
+Rufo took his eyes off the door. He drew his knife instead, and Pen's stick out of his belt, and cut one notch across it, deep.
+
+"One," he said.
+
+This time Liora said nothing.
 
 They climbed the nave between the rows with the lamp, and the dead sat with their heads bowed and did not look up as they passed. Behind them, at the bottom, the knock came, and the long wait, and the knock.
 
@@ -15383,6 +15389,8 @@ It was a long table of black iron, hip-high, and on it lay an iron soldier in tw
 Gaius went to the altar. He took his lenses out of his tunic and put them on, and bent over the open breast, and his eyebrows went up.
 
 Marcus looked over his shoulder. On the inside of the iron there was writing, in a hand as small as a clerk's, line under line from the neck of the breast-piece down; and the last line was still being written. He watched it grow. It crept across the iron with nothing to write it, a stroke and the next stroke, slow as sap. The line above it had set dull already, and the one above that.
+
+*Then they go to an altar,* Gaius had said in the gorse, *and something's written into them, and they stand up.* This was the altar he had meant. Every golem they had faced at Bastion had lain on a table like this one while the writing went in. When the last line had set, the one lying there now would get up and walk to the wall, and stand with the rest until it was wanted.
 
 "It's good work," said Gaius. "That's the obscenity of it."
 
@@ -15406,7 +15414,7 @@ He walked in with *Balance* in his fist, past the altar and the soldiers at its 
 
 "The drowned iron," said Brokk, low, from the door. His hands came out of his belt.
 
-On either side of the altar's foot the two soldiers turned their heads.
+On either side of the altar's foot the two golems turned their heads.
 
 They came as rockfall comes, all at once after nothing. The nearer walked into Rufo, who had got his shield up in front of Alana, and the shield rang like a struck pan. Rufo went backward off his feet and across the floor into the moulds, and the sand rose round him in a black cloud. Valeria drove the Farrier's point into the slit of the other's helm, and the point sank to the socket, and it did the iron no harm at all. It turned its head on the spear. It lifted its arm.
 
@@ -15422,7 +15430,7 @@ On the inside of the broken breast-piece the line of writing had stopped half th
 
 Kolbrand stepped back from under the fist. He looked at the broken ore on the altar's edge, the white crust and the black inside it; and then he carried *Balance* back to the door, and grounded it, and stood on the threshold facing the stair, with the furnace's red on his cloak behind him. When the halls came up the line he did not move out of the doorway for them, and they went in round him, one at a time.
 
-Valeria worked the Farrier out of the slit with her foot on the iron's knee. Rufo climbed out of the moulds black from head to foot, spitting sand, and felt down his ribs with two fingers, one at a time.
+Valeria worked the Farrier out of the slit with her foot on the iron's knee. Rufo climbed out of the moulds black from head to foot, spitting sand, and cut the second notch in Pen's stick before he did anything else. Then he felt down his ribs with two fingers, one at a time.
 
 "All there," he said.
 
@@ -15438,11 +15446,13 @@ It was the sea.
 
 It stood up out of the floor in a column as thick as a tower and as high as the vault, grey-green and moving. There was weed in it, turning, and sand, and once a fish drifted by inside it, slowly, upside down. Bands of bronze circled it from the floor to the vault, close as the hoops on a cask, and every band was cut with signs he did not know, and the water strained against them and could not pass. Under it, in the floor, a fire burned in a pit, in bronze bands of its own; and where the bottom of the sea touched the top of the fire the water was screaming. The steam climbed the column's side in a white sheet and away into a flue in the vault, and the whole room shook with it.
 
+"It is alive," said Thalassa. "You would call it a water elemental. We call it the sea."
+
 At the column's foot, where the ends of the bands met the floor, the anchor was worked through their rings, black, with the steam curling round it and never into it.
 
 Two clerks sat at a desk by the wall in oilskins, with their book open in front of them and its pages gone limp as wet cloth. Valeria walked toward them, and they stood up and held out their wrists.
 
-Then the sea turned on them.
+Then the elemental struck.
 
 A tongue of it lashed out between two bands, grey and solid, as a sea comes aboard over the bow, and took Gaius across the chest and laid him flat on the wet floor. It struck again. Marcus felt it go past his face, cold and heavy and salt, and heard it hit the wall behind him like a door thrown back.
 
@@ -15452,13 +15462,13 @@ She stood in front of the column, with the steam blowing her hair, while the wat
 
 *"They chained the* tide *and called it engineering!"*
 
-The sea stopped.
+The elemental stopped.
 
 The tongue of water hung in the air between two bands and did not strike. Then it drew back in, and the whole grey column leaned toward Thalassa, out against its bronze toward where she stood, as a chained dog leans toward a voice it knows; and the weed in it swung round toward her, and the sand.
 
 On the first islet of the Shattered Coast, with the flood climbing the sand where no flood could climb, she had crouched and put her hand in the water and taken it out shaking. *It is afraid, Marcus,* she had said. *Water, afraid.* He had crouched beside her, and looked at it, and not known what she meant.
 
-She spoke to it now in her own tongue, low, far beneath the steam's scream, so that he heard it more in the floor than in the air. The sea leaned on its bands. Under his boots he felt the Spire's whole height take the strain.
+She spoke to it now in her own tongue, low, far beneath the steam's scream, so that he heard it more in the floor than in the air. The elemental leaned on its bands. Under his boots he felt the Spire's whole height take the strain.
 
 "The tide's making," said Thalassa, in Aeridor, to nobody. "Outside. It feels the flood."
 
@@ -15466,21 +15476,25 @@ The bands sang. Then the signs on them began to glow, dull and then bright, sign
 
 "*Down!*" said Valeria. "*Everybody down!*"
 
-The sea broke its harness.
+The elemental broke its harness.
 
-The bands burst, all of them, from the floor to the vault, and the anchor tore through its rings and came apart in the water, and the sea fell on the room. It did not fall on them so much as through them, all of it rushing one way: toward the wall that looked west. Marcus was on his face on the floor with a great cold weight going over his back. Something struck the far wall. The glass of the window there burst outward in one piece, and through the hole the sea poured out of the Spire in a long grey rope. On its way it passed over the fire in the floor, and the fire screamed, and went out.
+The bands burst, all of them, from the floor to the vault, and the anchor tore through its rings and came apart in the water, and the column fell on the room. It did not fall on them so much as through them, all of it rushing one way: toward the wall that looked west. Marcus was on his face on the floor with a great cold weight going over his back. Something struck the far wall. The glass of the window there burst outward in one piece, and through the hole the elemental poured out of the Spire in a long grey rope. On its way it passed over the fire in the floor, and the fire screamed, and went roaring up the flue.
 
 Gaius was going with it. Marcus saw him slide past on his back on the wet glass, toward the hole, with his hands out and nothing to take hold of. Rufo caught him by the belt with one hand and held him there, lying on his own face, with the water pouring over both of them; and then it had gone by, and it was over, and Rufo had him.
 
 "Still," said Gaius, coughing, "it *was* engineering."
 
-The room was dark, and full of steam that was thinning, and cold air was blowing in through the hole in the wall. Water ran away across the floor and out of the door and down the stair. In the floor the fire's pit lay dark in its bronze, with a little red in the bottom of it, sullen.
+The room was dark, and full of steam that was thinning, and cold air was blowing in through the hole in the wall. Water ran away across the floor and out of the door and down the stair. In the floor the fire's pit lay dark and empty in its burst bronze.
 
 Thalassa stood where she had stood. Of all of them only she was still on her feet. Her hair hung down her back in wet ropes, and she was looking out through the hole in the wall, west, into the dark, where the sea was.
 
 "It's gone home," she said.
 
 Liora was kneeling by Gaius with her hands on his chest where the water had struck him, and then on Sylara's arm, which had been in the steam to the elbow and come out red. The red faded under her hands. Marcus got up off the floor. His mail was full of the sea. He could taste it. In the doorway Brokk stood in the water running out over the sill, shaking it off his reel, and pulled the line once.
+
+Rufo sat against the wall, soaked through. He cut the third notch, and held the stick up for Marcus to see.
+
+"Half," he said.
 
 The two clerks were still standing by their desk with their wrists held out. Their book had gone out of the window with the water.
 
@@ -15502,7 +15516,7 @@ They stamped the burning oil out, and it was dark.
 
 He stood in the dark and smelled the oil, and the brine in his own clothes, and something under them, dry and faintly sweet, like a butcher's yard in summer when the bones have lain out in the sun. Far off, at the gallery's end, the hooded lamp burned. The thing hung between the columns against it, black.
 
-"She's quick," said Sylara, low, beside him. "She draws again before the first one's landed."
+"She's quick," said Sylara, low, beside him. "She draws again before the first one's landed. She learned on deer. Somebody else's."
 
 A woman's voice spoke out of the darkness at the gallery's end, cool and in no haste, from nowhere he could place.
 
@@ -15510,9 +15524,13 @@ A woman's voice spoke out of the darkness at the gallery's end, cool and in no h
 
 Then nothing.
 
-Marcus crouched behind the nearest column with Alana against his shoulder and her breath coming in short pulls. Somewhere to his left Rufo was saying something under his breath about the dark, steadily, a word at a time. He could not see Sylara. He knew where she was by her voice when she spoke again.
+Marcus crouched behind the nearest column with Alana against his shoulder and her breath coming in short pulls. Somewhere to his left Rufo was saying something under his breath about the dark, steadily, a word at a time. He could not see Sylara. He knew where she was by her voice when she spoke again, and she was not speaking to him.
 
-"She learned on deer," said Sylara. "Somebody else's."
+"Sylara," she said, to the gallery's end. "A warden of Silverwood."
+
+Sylara waited. Marcus had given up on an answer when the voice came down the dark with one word, and it came stiffly, as a word comes that has not been said in years.
+
+"Octavia."
 
 Something moved behind him, in the doorway, and he turned with his hand on his sword.
 
@@ -15532,19 +15550,25 @@ Marcus saw her pass against the far lamp: the hood, the bow, the long fair braid
 
 From the right, far down the gallery, an arrow struck stone. It was Eolan's. He had loosed at a column on the far side, high, and the shaft cracked off it and clattered away across the floor.
 
-From the dark at the gallery's end two arrows flew toward the sound, so close together that the second was off the string before the first had struck. Marcus saw them only as two white flickers in the lamplight. As the second flew, and the archer drew again, he saw her. She had stepped a pace out from behind the last column on the left to loose, and the far lamp was behind her. For the space of a drawn bow she was a shape against it: red hair, and white shoulder, and the pale curve of the bow.
+From the dark at the gallery's end two arrows flew toward the sound, so close together that the second was off the string before the first had struck. Marcus saw them only as two white flickers in the lamplight. As the second flew, and Octavia drew again, he saw her. She had stepped a pace out from behind the last column on the left to loose, and the far lamp was behind her. For the space of a drawn bow she was a shape against it: red hair, and white shoulder, and the pale curve of the bow.
 
 Sylara did not shoot her.
 
 She loosed at the thing between the columns. The arrow crossed the length of the gallery in the dark with a sound like a breath drawn through the teeth. Marcus did not see it fly, only arrive. The knot jumped on its chain against the light, and the cord sprang open round the shaft, turn after turn, like a coiled line when its lashing is cut; and out of it the cold rushed down the gallery toward them and past.
 
-The archer stepped out into the light.
+Octavia stepped out into the light.
 
 She stood by the keepers' table with an arrow drawn to her ear and its bone head on Sylara. Marcus saw her plainly now, far off and sharp: red hair loose on her shoulders; skin as white as the lamp's glass, and a great deal of it between the straps of her dark leather; the bone bow bent. Sylara had another arrow on her string, drawn, and it was on her.
 
-"Already drawn," said the archer.
+"Already drawn," said Octavia.
 
-They stood so. Neither of them loosed. Then the archer let the string down, slowly, as a woman sets down a cup she has decided not to drink. She turned her back on all of them and walked away past the keepers' table into the dark at the gallery's far end, where there was a door, and through it.
+They stood so. Neither of them loosed.
+
+"Well?" said Sylara.
+
+"It would taste of nothing," said Octavia. "Everything does, now. That is what he means to give you all."
+
+Then she let the string down, slowly, as a woman sets down a cup she has decided not to drink. She turned her back on all of them and walked away past the keepers' table into the dark at the gallery's far end, where there was a door, and through it.
 
 Eolan stood behind the column at Marcus's side with his arrow drawn and her back in front of him the whole way, plain against the light.
 
@@ -15552,7 +15576,7 @@ Eolan stood behind the column at Marcus's side with his arrow drawn and her back
 
 "Her back," said Eolan, and let his string down.
 
-The keepers at the gallery's end were two old men. They had sat at their table under the hooded lamp all that while with their hands flat on their book, and they did not get up until Valeria told them to.
+The keepers at the gallery's end were two old men. They had sat at their table under the hooded lamp all that while with their hands flat on their book, and they did not get up until Valeria told them to. Rufo braced Pen's stick on the edge of their table and cut the fourth notch.
 
 Afterward Sylara walked the floor and gathered the bone arrows one by one, and looked at the heads, and threw them away. She walked back along the gallery with her own arrow from the knot and slid it into her quiver. Something in the quiver chimed against it: the silver pin she had shot out of Livia's hair on the moor.
 
@@ -15616,7 +15640,7 @@ They leaned in their glasses, all down the shelves, all together, toward her, an
 
 And behind him the cold stole in at the door. He felt it on the back of his neck. It came down from the stair above, from the dark over the landing, and in round them toward her, toward the vial, as the draught in a house goes toward a fire.
 
-"She's spending them," said Alana. Her voice was flat. "All of them. At once."
+"She's spending them," said Alana. Her voice was flat. "All of them. At once. On the door."
 
 "And herself," said Liora.
 
@@ -15628,7 +15652,9 @@ The vial burst in Livia's fingers. It broke into splinters and a little black du
 
 He turned round.
 
-The doorway was empty. There was the landing outside, and the dark of the stair climbing from it, and nobody.
+Octavia stood in the doorway with the bone bow still raised. She was not looking at him. She was looking past him at Livia, and at the lights on the shelves, back in their glasses, every one. Then she lowered the bow and took one step back, and the doorway was empty: the landing, and the dark of the stair climbing from it, and nobody.
+
+*That is what he means to give you all,* she had said in the gallery.
 
 Livia was looking at the doorway too. She stood by her table with her hand still raised where the vial had been, the fingers spread, and went on looking at it; and what was in her face, in the pale light of her library, was something that was almost, horribly, gratitude.
 
@@ -15636,7 +15662,9 @@ Then she sat down. She put her hand in her lap, over the thread, and did not loo
 
 "Leave her," said Marcus.
 
-There was one more, and the night was going. The halls had come up behind them, and two shield-men took her door with their hammers, backs to it and faces to the stair, and kept their eyes off the lights.
+Sylara stood in the doorway a moment with an arrow on her string, looking up the dark of the stair where Octavia had gone. Then she came away.
+
+Rufo cut the fifth notch. There was one more, and the night was going. The halls had come up behind them, and two shield-men took her door with their hammers, backs to it and faces to the stair, and kept their eyes off the lights.
 
 On the landing Alana held out her right hand to Liora without a word. It was shaking from the wrist, and the palm was blistered white across the old burns. Liora took it in both of hers, and they stood like that in the light from the library while the shaking went on, and on, and at last began to ease.
 
@@ -15797,6 +15825,12 @@ Alana was at his elbow. He had not heard her come. Her face was turned up to the
 "Then it waits for the morning," said Alana, "and drinks that."
 
 Behind them Gaius said, "Then I'd rather it didn't get the morning."
+
+*The door can finish opening the* expensive *way.* Lucan had said it on the last stair, and this was the way: the day, and then the morning, and then the door at the top standing open. The dark had come down round him, and he had gone on up into it and not come out, and it had lain in the stair's mouth all the rest of the night. With his anchors gone, it was the last wall the old man had. Once Valeria had put the butt of a garrison spear into it as far as her arm would reach, and drawn it back rimed white to her fist, and looked at her palm.
+
+"It held that stair all night," said Marcus, "with no sun."
+
+"It had the anchors' cold," said Alana, "all of it at once, when we cut them. That's spent. It's all one dark now, from the stair's foot to the sky, and it drinks the warmth out of whatever goes into it."
 
 "Then we hold here till dusk," said Marcus, "and go up when it's done drinking."
 
@@ -16028,7 +16062,7 @@ On the flags Drusilla stood in front of Tiberius. She was a head taller than he 
 
 She did not touch him, and he did not touch her. She stood beside him, a little behind his shoulder, and the two of them stood there together on the open ground in front of the shields with the dusk coming down, and the whole forecourt held its tongue.
 
-The sun was gone. Over the Spire the dark came down out of the sky.
+The sun was gone. Over the Spire the dark came down out of the sky, with nothing left to drink.
 
 It sank slowly into the Spire's open top, and was gone into it; and the sky over Corvus was only the sky at dusk, green in the west, with the first stars pricking out over the sea. Over the Spire's broken top, where the dark had stood all day, a round of the sky stayed black. The stars came out all round it, and none in it.
 
@@ -16102,7 +16136,7 @@ At the top the door stood half open, as it had stood in the dark the night befor
 
 In the gap stood Lucan.
 
-He had a sword. It was long in the blade and old, a king's sword, with a plain cross and a hilt bound in worn leather, and he held it in both hands, point up, correctly, as a boy is taught to hold one in a palace yard and never afterward forgets. He was out of breath from the stair, and he did not trouble to hide it. In the lantern light from below his face was grey and tired, more tired than Marcus had seen any face that was not dead.
+He had a sword. It was long in the blade and old, a king's sword, with a plain cross and a hilt bound in worn leather, and he held it in both hands, point up, correctly, as a boy is taught to hold one in a palace yard and never afterward forgets. He was out of breath, and he did not trouble to hide it. In the lantern light from below his face was grey and tired, more tired than Marcus had seen any face that was not dead. There was frost in his eyebrows and on the shoulders of his black coat, and on the backs of his hands where they held the hilt. He had made his war with clerks and the dead, and at the last with the dark. Now he kept his own door.
 
 "Behind this door," said Lucan, "is the Calm." He looked down the stair at them. "No more winters. No more books. Every history ends, Highness. I have only chosen how."
 
@@ -16124,7 +16158,7 @@ In the middle of the chamber a basin of black stone, as wide as a cart's bed, st
 
 It was a Heart-Stone, black, rough-sided, as tall as a child, and it stood in its basin as the stone of Silverwood stood in its pool; but there was no water round its foot. The dark lay there instead, and filled the basin to the brim, level, and showed nothing: not the stars over it, nor the crystal standing in it, nor Rusca's lantern when she carried it in through the door. Cold rose off it, so that Marcus's face ached on the side of him nearest to it. Overhead, in the round of the sky above the basin, there were no stars.
 
-Lucan had backed away round the basin's far side. He kept out of the dark. He came on again round its rim with his sword up, and Marcus met him, and they fought round the basin with the glass ringing under their feet and the cold of it on one side of their faces. Behind Marcus the others spilled through the door and spread along the wall, and none of them stepped between. Rufo stood just inside the door with his shield. Valeria stood beside him with the Farrier grounded, and her thumb moved on the ash, and she did not lift it.
+Lucan had backed away round the basin's far side. He kept out of the dark. He came on again round its rim with his sword up, and Marcus met him, and they fought round the basin with the glass ringing under their feet and the cold of it on one side of their faces. Once the fight brought the old man close to the rim, and the dark lifted in the basin toward him, and he gave ground from it faster than he had given it to Marcus's sword. Behind Marcus the others spilled through the door and spread along the wall, and none of them stepped between. Rufo stood just inside the door with his shield. Valeria stood beside him with the Farrier grounded, and her thumb moved on the ash, and she did not lift it.
 
 The old man was slower now. His breath sawed in his chest. Once he made a good stroke, a little cut at Marcus's forearm that he must have been saving since the stair, and it opened the sleeve and the skin under it, and Lucan's face did not change. Then Marcus beat the long blade down and followed it, and drove him back across the floor, pace by pace, away from the basin, to the south side of the chamber where the wall was broken lowest; and Lucan's heel came against the broken edge, and stopped there.
 
@@ -16142,7 +16176,7 @@ He put the point of his sword against the old man's breast, over the black coat,
 
 For a little Lucan stood and looked at him down the length of the blade. Then he lowered the long sword until its point rested on the glass.
 
-"A last figure, then," he said. "Between professionals. The door will finish opening in the morning. It will drink the morning, and then it is open, and nothing you have brought up my stair can shut it. Except me." He did not look at the basin. "I'll shut it for my life. That is my offer. It is a fair price, and it is the only one there is."
+"A last figure, then," he said. "Between professionals. The door will finish opening in the morning. It has had the day, and most of me. It will drink the morning, and then it is open, and the Calm goes out of it down every warm road under the sea, to your Isles and to mine; and nothing you have brought up my stair can shut it. Except me." He did not look at the basin. "I'll shut it for my life. That is my offer. It is a fair price, and it is the only one there is."
 
 Marcus did not answer him.
 

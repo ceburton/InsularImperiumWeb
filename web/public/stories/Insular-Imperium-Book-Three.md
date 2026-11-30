@@ -32,6 +32,7 @@
 26. [Chapter Twenty-Six: The Bells](#chapter-twenty-six-the-bells)
 27. [Chapter Twenty-Seven: The Argument](#chapter-twenty-seven-the-argument)
 28. [Chapter Twenty-Eight: The Dawning Crown](#chapter-twenty-eight-the-dawning-crown)
+29. [Chapter Twenty-Nine: The Calm](#chapter-twenty-nine-the-calm)
 
 ---
 
@@ -16509,3 +16510,497 @@ Ghash sat down. The bench took his weight and complained of it, and he reached p
 All down the tables the army ate. Kolbrand wanted to know what the fish had cost and who was owed for it, and Rusca told him nobody, and he did not believe her, and they began to argue about it across Gaius, who corrected both of them. The halls wanted the pork. The Lanciarii wanted the halls' beer. Somebody at the Third's end of the table wanted to know whose army this was, and three people told him at once, and none of them said the same thing.
 
 Marcus ate at the Survey's table, a mackerel on his bread and the oil running down his wrist, and listened to them.
+
+---
+
+# Chapter Twenty-Nine: The Calm
+
+**VARUS**
+
+The guild's oil-boats came in over the bar on the last of the flood, a little before the turn of the night, three of them in a string with their sweeps going slow. They were so deep with jars that the harbor ran along their wales, and none of the three showed a light. The guild had never needed a lantern to find its own steps.
+
+Varus sat on the jars in the second boat in a smock that was not his, with the oil coming through the seat of his breeches. He had sat on them since noon. He had come aboard under the west head out of the *Excise*'s boat with the old keeper's tag held up in his hand, and the master had leaned out over the jars and read it, and looked longest at the little lamp drawn at its foot in three strokes, and given him a hand up. Then he had taken the smock off a peg in the bow and held it out. Every Survey post along the north shore knew a Navarchy coat on sight. Varus's was in the locker aft with his sword, and the *Excise* lay off the east head in the Grey, by the rock the chart did not have and the boats did, with the bosun at her steering oar and his orders: if Varus had not come out to her by the next dark, he was to take her west.
+
+The bosun had not asked what Varus meant to do ashore. Varus could not have told him.
+
+He had gone west from Lessa two nights ago on the first of the ebb, as far as the next head, and lain all the next day in the Grey there with two of her oars lashed down to their benches, one on either side. He had looked at them a good deal. Then he had brought her back along the coast in the dark, across the harbor's mouth, to the rock off the east head. The entry the quaestor read out on the steps wanted her master hanged at his own yard, and her people held at any post they put into; and in the red book in his shirt there was *lost* after two of their names, in his own hand. He did not see what good it would do them to have him hanged as well. He meant to go up to the Survey's door and give his name, and ask what the form said about that.
+
+It would cost him nothing he still had. His mother had lived twenty years on his father's pension, in two rooms over the net-lofts at Ostra, and it was paid at Thessa out of the Navarchy's books against his name. His name had been struck since the gap at Cyrene. That price was paid already, and could not be asked of him twice.
+
+The master took them over the bar by feel, with a boy in the bow sounding with a pole and calling the depth back low, and then the boats felt their way up the harbor under the town. The quay lay black along the water, and above it the lamps of Lessa stood in their windows up the hill. The smell of the jars lay over the water round him: the good oil, grassy and green, that caught in the throat. The master had given him bread at noon with a cup of it to dip the bread in, and salt sprats out of a crock, and had eaten his own with his back against the jars, watching the shore go by in the fog and saying nothing at all. Varus's hands were cold. He had kept them tucked into the smock since sundown.
+
+The old keeper was waiting at the head of the steps with a lantern and a handcart, to see the jars up. He swung the lantern out over the first boat as she drew alongside, and then over the second, and in its light his eyes found Varus among the jars and stopped there.
+
+"Salt-house," he said, before Varus was out of the boat.
+
+"Both of them?"
+
+"Both."
+
+He turned back to his jars.
+
+The night was still and clear and cold, and the stones of the quay were wet with dew. The salt-house stood beyond the net-loft, toward the quay's end: a low stone store with no window, its door barred on the outside with a balk set in two iron brackets. Two of the dead stood at it, one on either side, with their hands hanging empty at their sides. They did not turn their heads when he passed.
+
+He kept on to the quay's end, and stood a moment at the corner under the nine lamps. Across the lane the first house had its two lamps on the sill still, the old one with its tag and the new one beside it with none. Both were burning. He turned round and walked back the length of the quay.
+
+Under the weigh-house the file was hauling stone up off a new barge on its sledges, and its clerk stood at the head of it with his little lamp and his beads and called the count. Varus passed it with his eyes on the stones, as Sennius had.
+
+The Survey's door stood open under its lamp, and the clerk sat at his desk by the brazier with the night man's book open under his hand. Varus stopped on the step and set his heels.
+
+The clerk looked up at the smock, and at the face above it, and did not know him.
+
+"Varus," said Varus. "Of the *Excise*. You have two of my men in your salt-house."
+
+The clerk considered him a moment longer. Then he reached across the desk for the night man's book, and turned it round to the night's page, and wet his pen, and wrote the name.
+
+"Post," he said.
+
+"None," said Varus.
+
+Behind Varus, under the weigh-house, the clerk of the file called the next figure and put his bead across, and no sledge came.
+
+He called it again.
+
+Varus turned round on the step. The runners had stopped grinding. The file stood along the quay where it had been when the count stopped, every man of it in his place on the ropes, and the sledges sat on the stones behind them with their loads on. For a moment that was all it was: a file of men stopped on a quay, waiting for the word.
+
+Then it was not a file.
+
+Varus had watched men at the oar since he was a ship's boy, and he knew the moment when a crew stopped pulling as a crew and became so many men in a boat. One had let his weight go onto one foot. One had his hand up at his shoulder, where the rope had lain across it. One was rubbing the back of his neck. One was turning his head, slowly, to see the man beside him, and one had sat down on the edge of a sledge. The clerk stood among them with his little lamp held up in one hand and his frame of beads hanging from the other, and his eyes went from one face to the next in its light.
+
+At the back of the Survey's house a door opened, and the young quaestor hurried through it with his list, still buttoning his coat, and passed Varus on the step without seeing him. It was the one who had read the *Excise* her entry. He stepped out to the edge of the light on the quay and opened the list, and began to read the file its form, heading by heading, with the white closed hand on his breast. *Post: Lessa, the quay. Row: the night file. Count, answering to—*
+
+They went away from him while he read.
+
+They did not go together. They went each his own road, as a crew goes when the ship is paid off: up the steps between the houses, along the quay toward the heads, one straight up the nearest lane at a run with his oilskin slapping at his legs. The man on the sledge stayed where he sat, and studied his hands. The quaestor read on. He was a good clerk. He read it to the foot, to a quay with nobody on it to answer him, and then he closed the list and sat down on the Survey's step under the lamp.
+
+One of them had not gone far. He had come out of his place near the file's end, and walked a little way along the quay to the weigh-house, and stopped under it.
+
+The weigh-house stood open to the quay in three arches, and in the middle arch, under a lantern on a hook, the beam hung on its chain, drawn up for the night with its pans lashed under it: a great balk of oak shod with iron at both ends, black where the weighers' hands had been on it. The young man stood under it, looking up. He was long in the back, and even with his head tipped back the stoop showed in his shoulders.
+
+Varus had looked at his face two nights ago, and not known him. *The weigher's girl,* the old keeper had said, of a quaestor of Brine Lane. And off the east head Sennius, of a lad off the quay who had meant to chart every rock on the shore: *He went into the Survey, Captain.*
+
+He set off along the quay to the salt-house, fast.
+
+The two at its door had gone. He got his shoulder under the balk and heaved it up out of its brackets, and the door swung inward, and the smell of salt came out of the dark at him. Eppius was on his feet already. Thucer sat on the sacks with his back against the wall.
+
+"Captain," said Thucer.
+
+He got up and stepped out, and took the balk from Varus, and set it back in its brackets across the empty doorway, where it went. Then he stood back and considered it.
+
+"Is she out there, Captain?" said Eppius.
+
+"Off the east head, with the bosun." Varus jerked his head along the quay. "The oil-boats are at the steps. Go down to them and stay there till I come."
+
+They ran. Varus stood by the salt-house and waited for the young man to come by.
+
+The town had woken. Up every lane the bolts were going back, close together, door after door, and the doors were opening. The lamps had gone from the windows. They were in the doors now, in people's hands, held up; and the dead walked up the lanes between them, and as each one passed, the lamps rose to his face. At the mouth of the nearest lane an old woman in her shift held hers up to a man's face and searched it, and let him go by, and held it up to the next. Somewhere up the lane behind her a voice said a name, and then said it again, louder. Three doors up, a dead man in a cooper's apron had stopped, and the woman in the door put her lamp into somebody's hands behind her and took him by both arms. A man with a lamp pushed down the next lane against all of them, holding it up to every face, and on past Varus to the quay's edge, and along it, still holding it up.
+
+Varus's father was on no quay. The sea had kept him, and the sea did not give back what it kept.
+
+The young man walked by without a glance at Varus, at the steady pace of a man on an errand who knows the way. He had the Survey's oilskin on over his own clothes, and a woollen cap pulled down to his ears. Varus followed him. On the Survey's step the young quaestor still sat under the lamp, and did not lift his head as they went by. At the corner a boy with a lamp held it up to Varus's face, and looked at it hard, and let him by.
+
+At the quay's end the old woman's stool behind the nine lamps stood empty, and the door beside her window stood open, with no light behind it. The nine burned on her sill and her shelf. Across the lane the first house had no light in it but its two.
+
+The young man did not go up onto the step. He stopped in the lane a little way off from the door and stood there with his arms at his sides, and did not knock.
+
+Varus stopped at the corner under the nine.
+
+A hand reached into the window and took up the second lamp, the one with no tag on its string. The bolt slid back. The door opened, and Rusca's father stood in it in his shirt with the lamp in his hand, and saw the young man in the lane. He came down off the step to him, and lifted the lamp beside the young man's face, and held it there.
+
+"Tor," he said.
+
+The young man took off his cap.
+
+He held it in front of him in both hands. His hair stood up where it had been. Then he looked past Rusca's father, in at the open door, where her mother stood at the foot of the stair in the edge of the lamplight, holding her shawl shut at the throat with one hand; and past her, up the stair, into the dark at the top of it. He kept his face turned there.
+
+Nobody came down.
+
+He sat down on the step with his cap in his hands.
+
+Rusca's mother slipped out past her husband. She took the shawl off her own shoulders and put it round the young man's, over the oilskin, and drew it together in front of him, and sat down on the step beside him. Her husband stood over the two of them with the lamp. None of them said anything. After a time he bent and held the lamp close to the young man's face again; and then he straightened, and stood the lamp down on the step, and stooped and gathered the young man up in his arms, shawl and all, and carried him in.
+
+Her mother took up the lamp and followed them in, and shut the door. The bolt shot across. A moment after, the lamp was back in the window. She set it on the sill beside the other, and took her hand away.
+
+Varus's hands were not steady. He waited for them. Then he took the red book out of his shirt.
+
+The tag lay between the leaves where he had kept it, with a dark stain at one corner where a jar had wept on it. He turned it over. The back was clean. He took his pencil out of the book's spine and held the tag flat on the cover in the light of the nine, and wrote on the back of it small, as he wrote the log: what was done, and in what order, and nothing that was not.
+
+*He came up off the quay to the weigh-beam, and stood under it.*
+
+*Then he went along to the house, and waited in the lane.*
+
+*Your father came out to him with the lamp, and said his name.*
+
+*He looked past him into the house, up the stair.*
+
+*Your mother put her shawl round him.*
+
+He read it over. Then he wrote *Varus* under it, and put the tag back between the leaves.
+
+Behind him somebody was climbing up off the quay. It was the old woman of the nine lamps, in a shawl of her own, alone. She went by him without a word and let herself in at her door, and a moment later she was in her window behind the nine with her net across her knees. She took up her needle, and went on with it by their light.
+
+---
+
+**MARCUS**
+
+The *Excise* came into Corvus at the beginning of summer, at evening, under all her oars.
+
+It was two months since the Spire. The halls had their ships at the old mole, loading for the capital, and below the town the fishing boats were hauled up on the shingle with the pitch-kettles smoking beside them and the nets spread on the stones to dry. The whole harbor smelled of pitch and fish and hot rope. Marcus was on the mole with Nerva, who was telling him what was wrong with *Constancy*'s new foremast, when the *Excise* rounded into the harbor's mouth with the low sun behind her. She was a long low galley with her sail brailed up to the yard, and every oar on both her sides lifted and dipped together. Nerva stopped in the middle of the foremast to watch her come.
+
+"She's pulling well," he said, and watched her all the way in.
+
+Rusca was at the end of the Spire's quay. She came down there most evenings after her day at the Survey's books, and stood at the quay's end with her hands in her sleeves and watched the harbor until the light was gone, and then climbed back up the hill. Marcus had seen her there a score of times from the mole, and had not asked her what she watched it for. She stood there now very straight, in a grey gown that was not the Survey's black, with her copper braid knotted at the back of her neck.
+
+The *Excise* drew alongside the quay's steps, and all her oars came in together, and a man in a Navarchy coat came up the steps and stood on the quay's edge. It was Varus. He saw her, and went to her before he went anywhere else.
+
+Marcus was too far off to hear them over the gulls. He saw Varus take a red book out of his coat and something small out of the book, and hold it out to her: a stiff brown slip with a string through one end. Rusca looked down at it in his hand. Then she drew the linen out of her cuff, and wet her thumb and dried it on the linen, and took the slip from him and read it standing.
+
+She read it for longer than the writing on it could have taken. Then she said something short to Varus, and he answered her shorter. She folded the linen round the slip and put them back into her cuff together.
+
+She did not go back up the hill. She stayed at the quay's end with her hand closed on her cuff, watching the harbor's mouth where the *Excise* had come in, and after a little Varus stood beside her and watched it too.
+
+When he reached the mole he had his hat under his arm.
+
+"Highness." He glanced up the hill, at the academy's black walls along the top of the cliff. "The guild sent me down to see the trial, and carry it home. I'm told it's tomorrow."
+
+"It's tomorrow. We waited for the clans."
+
+"Then I'm in time."
+
+"And Lessa?" said Marcus.
+
+Varus looked at him a moment.
+
+"Quiet, Highness," he said.
+
+---
+
+"A trial," said Valeria. "For *him*."
+
+It was the next morning, on the lanes up the cliff, with the cohort climbing behind them in its best and the sun not yet over the hills. The bakers along the lane had their doors open, and the smell of the first loaves followed them up the street.
+
+"Especially for him," said Marcus.
+
+She walked a few steps on that. Then she said nothing else all the way up, which was worse.
+
+The chairs' hall opened off the academy's court on the side away from the sea. It was round, and it had no roof. The roof had come down in the fire the winter Corvus fell, and the halls had spent a week of the spring carrying it out in baskets and sweeping the floor, so that now the floor lay bare and clean and the sky stood over it, blue, with the gulls going across. Round the floor the benches rose in tiers of stone, where the chairs had once sat to hear one another argue, and high in the wall above the top tier the iron brackets stood out all the way round, empty. The great ring had hung in them. On the first day of autumn, Alana said, the town used to bring its children up to stand under it. When the sun got onto the walls they still smelled of the fire.
+
+The eldest lay along the top of the wall on the sea side, with its chin on the broken stones and its tail hanging down outside, and its yellow eyes half shut. On the Spire's broken wall it had asked Marcus for Lucan, and been told that he would be tried. It had come to watch him tried.
+
+The halls had the tiers to the left of the door, in their steel, with Kolbrand among them in his crimson, and below him on the lowest bench the keeper of their book, with the book shut on her knees. The wood sat across the floor from them, Vael-Anar and the elders with their hands in their sleeves, and a score of the hundred behind them with their bows unstrung. The clans had the lowest bench on the sea side, all of them, as close together as they could sit, with Sszarra among them and the eldest over their heads. The White stood along the back under the broken top of the wall in their white and steel, with Cassandra at the end of the line. The cohort and the Lanciarii filled the tiers that were left, up to the brackets, and Thalassa and the few of her people who had stayed sat among the cohort. At the back by the door, under the wall, stood the Tharsians of the north shore, who had come up the hill in their good clothes to see their king tried and would not sit down. Varus stood among them in his coat.
+
+Alana had a trestle from the halls' lines on the floor, with her paper on it and her ink and her pens.
+
+They brought Lucan in at the second hour between two of the halls' shield-men. He was in black, in his felt shoes, and he walked a little ahead of the two of them, because their legs were shorter than his, and stopped in the middle of the floor when they stopped. There was a stool for him there. He sat down on it and put his hands in his lap, and his eyes went round the hall once, tier by tier, all the way round, and up to the eldest on the wall, and last of all to Marcus.
+
+Marcus stood up off the lowest bench.
+
+"This is Lucan," he said, "King of Tharsis."
+
+His voice rang round the hall and back to him off the walls.
+
+He said the rest of it plainly. This man had made war on the Isles, and on every people sitting there, and on his own. He had written the dead and set them to work, and he had written the living into his books against the day they would be dead. Every people in the hall had something against him. Each would put it to him, and hear his answer, before all the others; and then the crown would say what was to be done with him.
+
+Lucan heard him out.
+
+"Am I to be asked, Highness," he said, "or told?"
+
+"Asked."
+
+"Then I'll answer."
+
+He answered for most of the morning. He never raised his voice, and they heard every word on the top tier. He gave them the nine wars of the succession by their years and their kings, and the famines, every fourth winter, by the winter and the island, and what the crown had been asked for each time and what it had sent. Of the winter of Thessa he gave them what a loaf had cost there by the spring, and how many the town had kept in its cellars that winter because the ground was too hard to dig. He gave them the islands he had taken, in the order he took them, and what each had eaten in its first winter under him, which was more than it had eaten in its last winter under the crown. He gave them his dead: how many he had written, and where each file stood, and what it had built, the quays and the paved roads and the granaries of Tharsis that had stood full for fifteen years. He had no paper in front of him, and asked for none. He was tired, and exact, and he answered every question that was put to him, and once or twice a better question than the one he had been asked.
+
+Once, of the islands, he said, "I fed them first. Before anything else was done to them, they were fed. I should like that entered with the rest."
+
+Alana wrote it down with the rest. Marcus watched her lips moving over his figures as she wrote them, and saw her pen go on each time without stopping.
+
+Nobody on the benches said he had lied about a figure, and Marcus saw faces on every tier that would have liked to.
+
+"There's a receipt," Lucan said at the end of it, "in the bottom drawer of my table in the Spire. It's where the account begins. I'd like it read."
+
+"We have it," said Marcus.
+
+Rusca brought it down from the cohort's tier. She had taken it out of the drawer herself in the spring, with everything else in the Spire that had writing on it, and entered it. She gave it into Marcus's hand and went back to her place.
+
+It was a half-sheet, and the hand was bad. Marcus read it out: so many measures of wheat, received, against one shard of the stone of Thessa. Thessa's lord had signed it at the foot in big clumsy letters that ran off the end of the line. Under it, folded in two, was a letter on heavy paper that had stayed white, with the crowned dolphin in red wax at its foot. It was short. He read that out too.
+
+*The crown has had its lord of Thessa's letter, and is sorry for it, and can send nothing before the spring.*
+
+Under it was his father's name, in his father's hand. It was a younger hand than the one Marcus knew, rounder, and it had pressed harder into the paper.
+
+He read that out as well. The old scar along his jaw pulled tight. Then he gave both sheets to Alana for the record, and she laid them on the trestle and stood her inkhorn on them.
+
+"Every stone after that one I took," said Lucan. "That one I bought."
+
+At the back of the hall Varus was looking at the half-sheet under the inkhorn. He was still looking at it after everyone else had stopped.
+
+At noon they stopped for bread. Oppius's boys worked along the tiers with baskets, and the hall ate where it sat: the halls' black bread with their smoked mutton folded into it, and Oppius's sausage, and a hard white cheese the wood had brought, which the halls looked at and passed along. The clans did not eat. When the basket reached the stool Lucan took a heel of bread off it, and thanked the boy, and ate it slowly with his hands in his lap between the bites. Then he picked the crumbs off his knees, and ate those too.
+
+In the afternoon they put their questions to him.
+
+Varus asked the first, from the back, where the north shore stood, as quietly as Lucan had answered.
+
+"Lessa," he said. "Ostra. Were they in your books?"
+
+Lucan turned on his stool to see who had asked, and knew him.
+
+"Captain." He turned back. "Every town in Tharsis was in them. Lessa in the first quarter, with Thessa. Ostra in the third."
+
+At the back the Tharsians stood very still. Then a woman among them sat down where she stood, on the flags, and the people round her let her.
+
+Liora asked hers from the cohort's tier, without getting up.
+
+"Did you ever look at them? At their faces."
+
+"In Tharsis one doesn't," said Lucan.
+
+"I asked if you did."
+
+He took his time over it.
+
+"No," he said.
+
+Liora's mouth went in at one corner. She asked him nothing else.
+
+Then Kolbrand stood up among the halls.
+
+"The drowned iron," he said. "The Long Seam. Was it yours?"
+
+"It was entered."
+
+Kolbrand held out his hand without looking down, and the keeper got up off her bench and put the book into it, opened from the back. He carried it down onto the floor and laid it on Alana's trestle, open, and stood over it, and took his knife out of his belt. Marcus was near enough to see the leaf: a line in the halls' marks, and a name small under it, and at the head of the line a mark by itself.
+
+"Tharsis," said Kolbrand, with his thumb beside it.
+
+He set the edge of the blade to the mark and scraped, short strokes, careful, with his other hand spread flat on the leaf to hold it still, until the mark came away in brown dust and the hide under it showed pale. He brushed the dust off with the side of his hand. Then he took up Alana's pen without asking for it, and wet it in her ink, and wrote in the pale place in the common letters, big and square and slow: *Lucan.*
+
+He turned the book round on the trestle so that it faced the stool.
+
+Lucan leaned forward and read it, and sat back.
+
+"Yes," he said. "That's correct."
+
+Along the halls' tiers the steel shifted once, all together, and was still. The keeper took the book back into her arms and carried it to her bench, and sat down with it, and did not shut it.
+
+Marcus waited until Kolbrand was back in his place. Then he stood up again.
+
+"Each people judges its own, before the others," he said. "He isn't anybody's own. So I'll ask each of you what you'd do with him, and then I'll say what's done, and you'll watch me do it."
+
+He turned to the halls first.
+
+"Alive," said Kolbrand. "A dead debtor we strike. A living one we lend to."
+
+"The wood keeps no prisons," said Vael-Anar. He let a moment go by. "Keep him somewhere without trees."
+
+The clans said nothing, which from the clans was yes. Sszarra looked at Marcus across the floor, and closed both gold eyes at him, once.
+
+"We say the words over the dead," said Cassandra from the back. "He isn't dead. He isn't ours."
+
+Marcus faced the stool.
+
+"You'll live," he said.
+
+Lucan sat with his hands in his lap.
+
+"There's a rock in the north sea with a spring on it and a house, and nothing else but birds," said Marcus. "You'll live there. You'll keep its books: what nests, and what hatches, and what the gulls take. And every quarter the crown's books will come out to you on the boat, all of them, for a second opinion, and go back with what you think of them written in the margins. I'll read it."
+
+Lucan did not answer at once. The gulls went over. Below the cliff the sea broke along the rocks, and drew back.
+
+"I never once asked the dead if they *wanted* the Calm," he said. "Odd. I audited everything else."
+
+He turned his head to Alana at her trestle.
+
+"Would you enter that?"
+
+Alana wrote it in.
+
+Beside Marcus, Valeria's thumb went to the Farrier's haft and stayed there.
+
+On the wall the eldest got up. It spread its wings over the hall, and their shadow swept across the floor and over the old man on his stool. Then it dropped off the wall into the air over the sea. It banked away to the left, low along the cliffs, and was gone.
+
+Lucan's hands came out of his lap.
+
+"Three things," he said. "If the crown will. My brother's chair, from the Spire. My steward. And a book with nothing written in it."
+
+"You'll have all three," said Marcus.
+
+They took him out at his own pace, which was slow, with the shield-men a step behind him. The benches emptied after him from the top down, the north shore's people last of all, and the hall was nearly bare before Valeria stirred. She had sat through the end of it with the Farrier grounded between her feet, looking at the stool.
+
+"Birds," she said, to nobody, and got up.
+
+---
+
+They had kept Lucan since the spring in the old porter's room at the foot of the catalogue's bell-tower, at the corner of the court on the cliff's edge. It had an oak door on the court and a window on the sea, and three paces from its door, under the paving at the edge of the court, lay Tiberius and Drusilla. The halls had offered to set those flags straight. Marcus had told them to leave them.
+
+That afternoon Marcus climbed to the Spire for the old servant himself.
+
+The cold room was as they had left it in the spring: the three walls of day-books in their black bindings, higher than a man could reach, the chair with nobody in it, and the two empty hooks by the window where the old king's sword had hung. The old servant sat on a stool by the door in his quilted coat, with his hands on his knees. On the sill stood a small clay lamp, filled and trimmed, and not lit. He got to his feet at the sight of Marcus.
+
+"He's asked for you," said Marcus. "And for the chair."
+
+The old servant looked past him at the chair.
+
+"I'll come at the lamps, Highness," he said.
+
+Two of the halls carried the chair down behind Marcus on their shoulders. It was a plain old chair of dark wood with arms, and they set it in the porter's room where Lucan showed them, with its back to the window.
+
+At dusk the old servant crossed the court from the Spire with a basin in one hand and a water-jug in the other. At the door the halls' shield-man got up and looked in the basin, where the razor lay folded on a towel, and then at Marcus.
+
+"He shaves him," said Marcus.
+
+The shield-man stood aside, and the old servant went in, and the door shut.
+
+Marcus sat down on the bench by the door. He had meant to sit the first of the night and give the rest to somebody else, and he did not give it. The shield-man sat on the step with his shield against his knees. When the light was gone he felt in his pouch and held out a strip of the halls' black mutton without turning his head, and Marcus took it. It was smoked hard and tasted of smoke and salt and of nothing else, and he worked at it for most of an hour. He thought of another chair, in the Lesser Hall at home, drawn in under the board at the king's right hand with no cup set at it.
+
+The moon rose over the hills behind the town, a little past the full, and lit the court: the bell-tower's face, and the two long flags at the court's edge, with the moonlight lying in the crack between them.
+
+Through the door he heard Lucan's voice. It ran on low and level, unhurried, a line and a pause and then the next line, as a man reads figures aloud to somebody who is listening. Marcus could not hear the words.
+
+Toward the middle of the night Alana crossed the court with a cloak over her arm. She put it round his shoulders without asking whether he wanted it, and sat down on the bench beside him, and slid her hands inside his coat against his ribs. They were cold. It was summer.
+
+"You gave him the book," she said.
+
+"He asked for one."
+
+"He'll have it ruled before he sleeps." She listened to the voice through the door. "He won't be able to help it."
+
+She stayed until the voice stopped. Then she kissed him under the ear, and took her hands back, and went away across the court to bed.
+
+After that there was nothing. Once, late, he heard water poured into the basin, and then the old servant's step crossing the floor inside, and crossing it back. The moon went over the bell-tower. The shield-man slept sitting up with his chin in his beard, and woke each time he began to snore.
+
+The door opened at first light.
+
+The old servant stood in it with the basin, and stood aside.
+
+Lucan sat in his brother's chair with his back to the window and the grey light coming in past him. He had been shaved, and he wore a coat of good black cloth, buttoned to the throat, that Marcus had never seen on him. His hands were set on the chair's arms. His eyes were on the floor. Across his brow ran a seam, new, pressed in deep at the head and let go at the tail, and under it his face was calm.
+
+On the table by the door the water-jug stood washed, with the cup upside down beside it. The book with nothing written in it lay open there. He had ruled its first leaf in columns, and headed the columns across the top in his own small hand with the names of birds, and there was nothing in any of them.
+
+Marcus said his name. Nothing in the face answered, and the good black cloth did not rise over his chest.
+
+The cohort heard, as it heard everything, and by the time the sun was on the court they had begun to come. They stood in the door one or two at a time, and looked in, and most of them left again without a word. Gaius stood over the ruled page on the table for longer than he looked at Lucan.
+
+"Good rule," he said, and went.
+
+Rufo came, and looked once, and went.
+
+Liora brought Cassandra and three of the White, and Valeria behind them. Liora stood in the doorway a long time, looking at him.
+
+"He asked for this," said Valeria.
+
+"The dead don't get to choose this either," said Liora.
+
+She turned to Cassandra. Cassandra looked past her at the chair, and clicked her teeth once.
+
+"We'll say them," she said.
+
+The four of them stood round the chair in the little room and said the words over him, low, with Liora in the door. Marcus watched the seam. It faded on the old man's brow while they spoke, and was gone, and Lucan breathed.
+
+"He's one night dead," said Cassandra. "He'll have the day. Most of it."
+
+Lucan lifted his head.
+
+He looked at his hands on the chair's arms, and took them off. He looked round the room: at the White, at the table, at the light. His mouth moved and nothing came, and he wet his lips and tried again.
+
+"Ventidius," he said.
+
+Nobody in the room answered to it.
+
+He turned his head and saw the old servant by the door.
+
+"Tullus."
+
+"Majesty."
+
+"He spoke. At the end, in the spring." His voice was his own, dry and level, hoarse at its edges. "You were at the door. Did you hear what he said?"
+
+"No, Majesty."
+
+Lucan looked at Marcus.
+
+"You were at the door as well."
+
+"I saw your face," said Marcus. "I didn't hear him."
+
+"No." Lucan was quiet. "No. I was the only one."
+
+Marcus's hand had gone to the front of his coat, where the oilskin was. He took it away.
+
+"All his life he took an hour to say anything," said Lucan. "That, he said at once." He was quiet again. "I should like to hear it again."
+
+He sat with it all that day. The White left him, and returned, and left. The old servant stood by the door and would not sit, though Marcus offered him the stool twice. Toward noon Lucan asked for the book on the table, and the old servant brought it, and he held it open on his knee at the page he had ruled, and looked down the empty columns, and gave it back shut. Once he drank a little water, and set the cup back in its own wet ring. After noon the sun came in at the window behind him and laid the chair's shadow across the floor, with his own in it, and he watched them lengthen toward the door.
+
+In the afternoon Marcus asked him what his brother had been like.
+
+"Kind," said Lucan. "Late. He wept at plays, and at his own speeches, and at the famine, and he could not add a column to save his kingdom." He looked at his hands on the chair's arms. "It didn't."
+
+After that he said nothing else that Marcus heard.
+
+Toward evening the sun lay the whole length of the floor and climbed the wall by the door, red. Marcus glanced out of the door at the court, where the swifts had begun, and when he turned back Lucan's hands lay on the chair's arms again, and his eyes were on the floor, and he was not breathing.
+
+The old servant left the door and closed his eyes for him, and stood back against the wall.
+
+Out in the court the swifts raced round the bell-tower in the last of the light, screaming.
+
+---
+
+The Tharsians of the north shore asked for him, and Marcus let them have him. They crossed the harbor for him the next morning and carried him down the hill on a door, with his face uncovered and the old servant walking behind, and the rest of them stood along the lanes in their good clothes to see him go by, and every one of them looked at his face. Marcus walked down behind the old servant as far as the quay. They rowed him back across the harbor and buried him in their own ground, and that night two lamps burned side by side in a window high up in the Spire.
+
+The *Excise* sailed on the morning ebb, east for Tharsis with all her oars going, to carry the trial home.
+
+Marcus had kept Tiberius's sword. He had taken it off the dead man's chest in the court, before the White laid the flags back over him and his betrothed, and worn it since in its old scabbard beside his own.
+
+The fleet sailed for the capital on a clear morning: the *Answer* and the *Patience* and the rest of the crown's ships, the halls' ships deep in the water, the wood's grey hulls, and the clans' reed boats strung out on their lines behind Thalassa's people. Off the heads *Constancy* turned south alone, a long way out of her road, with Roderic and Alana aboard and Nerva on her deck.
+
+On the way down Roderic sat on the hatch one evening with a rag and a horn box of tallow out of his saddlebag, and held out his hand without saying what for. Marcus unbuckled Tiberius's scabbard and gave it to him. Roderic worked the tallow into the old leather with his fingers, a little at a time, along the seams first and then down the face.
+
+"It'll lie out on that step through the winters," he said. "Salt air."
+
+"It won't know."
+
+"I'll know." He turned it over and began on the back. "And I've seen what you do to a scabbard, Highness."
+
+Alana kept her weather-book morning and evening, as she always had. On the last evening she wrote one word in it and closed it, and Marcus read it upside down across the hatch: *Calm.*
+
+They raised the Stair Isle that evening and lay the night in its Grey. Marcus did not sleep, and Alana did not ask him to. She sat with him on the afterdeck in the dark with her back against his shoulder, and toward the end of the night she slept there. At first light Nerva took the ship in.
+
+He gave the steering oar to his mate and stood at the rail by Marcus while she crept in under oars through the narrows. There was not a breath on the sea. The blades dipped and lifted dripping, and every drip made a ring that spread out and out across the water and did not stop. The water was so clear and so still that Marcus could see down through it to the bottom: weed, and pale stones, and the ribs of a ship lying on her side with the weed grown up through her. On the right hand the east mole ran out from the shore and stopped short, broken, with its last stones under the water. Once Nerva's eyes went aft to the helm, and back.
+
+"She drew more than this one," he said. "The *Swift Heron*. I brought her out through here."
+
+"Out of the harbor of Halcyra," said Marcus.
+
+Nerva said nothing to that. After a little he went aft and took the steering oar back from his mate, and brought her in himself, close under the stair, and let the anchor go.
+
+The quay ran along under the cliff, and above it the town rose up the hill to its wall, burned, with its roofs gone and its windows black. Nobody had come back to it yet. From the middle of the quay the stair climbed the cliff to a gate in the wall: steep and narrow, with the rock on one side of it and the drop on the other, and a landing every so often where it turned.
+
+Nerva's cook had bread out on the hatch, and cold pork, and Marcus ate standing. Alana joined him at the rail with her pen and her inkhorn while they brought the boat round, and held them out to him.
+
+"You'll want this," she said.
+
+He took them.
+
+Two of Nerva's men rowed him in with Roderic to the stair's foot, and lay off on their oars to wait. The steps were cut into the rock and faced with stone, and the fire had cracked the facing, so that here and there a tread rocked underfoot. Thyme grew in the joints, and their boots crushed it, and they climbed in the smell of it. At the landings the torch-rings were rusted to the rock. Marcus led, with Roderic a step behind him on the open side, and in the stillness he could hear Roderic's knuckles going on his thigh. The sun was on the rock already. Halfway up, his shirt was stuck to his back under his coat.
+
+He had come down this stair once, in the dark, with the torches lit on every landing and the harbor burning under him, and in his head the flanking move by sea that Tiberius had given him at the top: the boats, the enemy's rear, the morning. He had believed it all the way down.
+
+At the top the stair opened onto a broad step before the gate. The gate's leaves hung open on their hinges, burned black, and beyond them grass grew in the street. The step was as wide as three men standing.
+
+Marcus unbuckled Tiberius's sword from his belt and drew it, and laid it on the top step, clean, with its point to the sea, and the old scabbard beside it.
+
+"He read it there," said Roderic. "Your brother's order. He sat down on that step to read it, with his helmet off." His knuckles had stopped. "Then he squared it on his knee and put it inside his mail, and stood up, and I came down."
+
+Marcus sat down on the step beside the sword. Roderic had turned his back on them both and stood a step below, looking out over the harbor, keeping the stair.
+
+Below them the harbor lay flat to the narrows. *Constancy* lay at the stair's foot with her oars drawn in across her and no wake behind her at all, and the boat waited beside her with its two men in it, resting on their oars.
+
+He took the oilskin out of his coat and opened it on his knee. The order was in it, and his brother's letter, and his brother's three letters to the king, and the roll. He did not unfold his brother's letter. He knew what it said. *Whoever does it, I owe him. Tell him so.*
+
+He unfolded the roll. Ninety-one names, in three columns, in his own hand gone brown; *Tiberius* at the top of the first column, and the rest of them in the order they had stood on the stair. He had promised that sheet once, on a ship in a fog, that there would be no new names on it, and he had kept the promise. The cohort's dead since then were in another roll, at the back of Alana's weather-book. Halfway down the second column was *Hispo*, who had stood at his left once, and had stood there again in the spring for as long as it took him to say Marcus's name.
+
+He looked at the bottom of the third column, where there was room.
+
+He unstoppered Alana's ink and wet the pen, and wrote *Tiberius* there, under the last of them. Under that he wrote *Drusilla*. The ink went on black beside the brown. There was room under them for one line more, and he wrote it small, so that it would fit.
+
+*The betrothed of the stair, paid in full.*

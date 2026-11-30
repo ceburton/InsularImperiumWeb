@@ -488,10 +488,10 @@
       "track": 29,
       "slug": "ch29-the-calm",
       "title": "Chapter Twenty-Nine: The Calm",
-      "duration": 2710,
-      "bytes": 21769832,
-      "sha256": "b765edc5c50057a57e1227738580b8f0c7d56eb55e00f03cd9368b7a5850364c",
-      "url": "https://audio.insularimperium.com/book3/v/b765edc5/ch29-the-calm.mp3",
+      "duration": 2711,
+      "bytes": 21779816,
+      "sha256": "5cf7abcc2954b212c09636021097741eeb55ce511281f3ffab3033dc68100f80",
+      "url": "https://audio.insularimperium.com/book3/v/5cf7abcc/ch29-the-calm.mp3",
       "firstPublished": "2026-11-30",
       "pov": [
         [
@@ -499,7 +499,7 @@
           "Varus"
         ],
         [
-          828,
+          829.2,
           "Marcus"
         ]
       ]

@@ -16543,7 +16543,7 @@ The night was still and clear and cold, and the stones of the quay were wet with
 
 He kept on to the quay's end, and stood a moment at the corner under the nine lamps. Across the lane the first house had its two lamps on the sill still, the old one with its tag and the new one beside it with none. Both were burning. He turned round and walked back the length of the quay.
 
-Under the weigh-house the file was hauling stone up off a new barge on its sledges, and its clerk stood at the head of it with his little lamp and his beads and called the count. Varus passed it with his eyes on the stones, as Sennius had.
+Under the weigh-house the file of the dead was hauling stone up off a new barge on its sledges, and its clerk stood at the head of it with his little lamp and his beads and called the count. Varus passed it with his eyes on the stones, as Sennius had.
 
 The Survey's door stood open under its lamp, and the clerk sat at his desk by the brazier with the night man's book open under his hand. Varus stopped on the step and set his heels.
 
@@ -16561,7 +16561,7 @@ Behind Varus, under the weigh-house, the clerk of the file called the next figur
 
 He called it again.
 
-Varus turned round on the step. The runners had stopped grinding. The file stood along the quay where it had been when the count stopped, every man of it in his place on the ropes, and the sledges sat on the stones behind them with their loads on. For a moment that was all it was: a file of men stopped on a quay, waiting for the word.
+Varus turned round on the step. The runners had stopped grinding. The file stood along the quay where it had been when the count stopped, every man of it in his place on the ropes, and the sledges sat on the stones behind them with their loads on. For a moment that was all it was: a file of the dead stopped on a quay, waiting for the word.
 
 Then it was not a file.
 
@@ -16579,7 +16579,7 @@ The weigh-house stood open to the quay in three arches, and in the middle arch, 
 
 Varus had looked at his face two nights ago, and not known him. *The weigher's girl,* the old keeper had said, of a quaestor of Brine Lane. And off the east head Sennius, of a lad off the quay who had meant to chart every rock on the shore: *He went into the Survey, Captain.*
 
-He set off along the quay to the salt-house, fast.
+Varus set off along the quay to the salt-house, fast.
 
 The two at its door had gone. He got his shoulder under the balk and heaved it up out of its brackets, and the door swung inward, and the smell of salt came out of the dark at him. Eppius was on his feet already. Thucer sat on the sacks with his back against the wall.
 

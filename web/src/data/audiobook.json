@@ -22,8 +22,8 @@
       "title": "Chapter Two: The Eulogy",
       "duration": 2048,
       "bytes": 16474852,
-      "sha256": "ef78725e02b9aa0f518083dd450836f45f476e3dde8c37db06d71a0f76b990ef",
-      "url": "https://audio.insularimperium.com/v/ef78725e/ch02-the-eulogy.mp3",
+      "sha256": "4d5aa027ede765af9b4d5a82ec0c1446dc1c89547da6ac7fceb5343d444cc606",
+      "url": "https://audio.insularimperium.com/v/4d5aa027/ch02-the-eulogy.mp3",
       "firstPublished": "2026-10-17",
       "pov": [
         [
@@ -169,9 +169,9 @@
       "slug": "ch08-not-a-lady",
       "title": "Chapter Eight: Not a Lady",
       "duration": 3534,
-      "bytes": 28364454,
-      "sha256": "02dfd76c7a7cd9c1868e6b392e2e37b09159d2ba570b1755754d6825ccc2e74c",
-      "url": "https://audio.insularimperium.com/v/02dfd76c/ch08-not-a-lady.mp3",
+      "bytes": 28364262,
+      "sha256": "d38ac1a2d00aedf0ec69cae7adfe4a07b4f90fac58386587610de25234c8f37f",
+      "url": "https://audio.insularimperium.com/v/d38ac1a2/ch08-not-a-lady.mp3",
       "firstPublished": "2026-10-17",
       "pov": [
         [
@@ -373,9 +373,9 @@
       "slug": "ch16-the-measure",
       "title": "Chapter Sixteen: The Measure",
       "duration": 3231,
-      "bytes": 25939306,
-      "sha256": "389c0a0bb6ec0b77d7cc831c4a4f2fefc62db6c7aa76a58a0e353107a75edf0b",
-      "url": "https://audio.insularimperium.com/v/389c0a0b/ch16-the-measure.mp3",
+      "bytes": 25938922,
+      "sha256": "ac02cc511ed4d22e1cf6c751347616ac16374999b47f1bedebd1ae9f8cb23e53",
+      "url": "https://audio.insularimperium.com/v/ac02cc51/ch16-the-measure.mp3",
       "firstPublished": "2026-10-17",
       "pov": [
         [
@@ -446,8 +446,8 @@
       "title": "Chapter Nineteen: The Angel of the Baths",
       "duration": 4601,
       "bytes": 36896950,
-      "sha256": "8ef49e17bdb67fa42e75ad49891a63f9edacf24601423c70cfa56cb2520e2561",
-      "url": "https://audio.insularimperium.com/v/8ef49e17/ch19-the-angel-of-the-baths.mp3",
+      "sha256": "f4cdc24cd10c4d380dc034bebd0423647583d654dfcf0a2ff7b983d6e84e02e8",
+      "url": "https://audio.insularimperium.com/v/f4cdc24c/ch19-the-angel-of-the-baths.mp3",
       "firstPublished": "2026-10-25",
       "pov": [
         [
@@ -506,8 +506,8 @@
       "title": "Chapter Twenty-One: Two Runners",
       "duration": 7549,
       "bytes": 60480109,
-      "sha256": "715f07861fe36f52d0dd570b8fb44ee4b7e09aab048b6a02496e3734be0fa74f",
-      "url": "https://audio.insularimperium.com/v/715f0786/ch21-two-runners.mp3",
+      "sha256": "de4f6a854c7b2786cd5bf7dff785e55a9e3fa63aa53a829b6093174861f8687f",
+      "url": "https://audio.insularimperium.com/v/de4f6a85/ch21-two-runners.mp3",
       "firstPublished": "2026-10-17",
       "pov": [
         [
@@ -546,8 +546,8 @@
       "title": "Chapter Twenty-Two: Slack Water",
       "duration": 6917,
       "bytes": 55422637,
-      "sha256": "5b2e0dbfeda370e7e9443acc09e1a8d8365b5733e4db37530ccf8a55b4fc121f",
-      "url": "https://audio.insularimperium.com/v/5b2e0dbf/ch22-slack-water.mp3",
+      "sha256": "5e3cee9160f22a0b3e8128735b25a3d2823696af12c78162acf7b67efb10e163",
+      "url": "https://audio.insularimperium.com/v/5e3cee91/ch22-slack-water.mp3",
       "firstPublished": "2026-10-17",
       "pov": [
         [
@@ -585,9 +585,9 @@
       "slug": "ch23-the-wakening",
       "title": "Chapter Twenty-Three: The Wakening",
       "duration": 8108,
-      "bytes": 64956016,
-      "sha256": "f5b9dfc1198714ce1532e049191b3ee031dd285fc02f28db16f7cb920e16eb56",
-      "url": "https://audio.insularimperium.com/v/f5b9dfc1/ch23-the-wakening.mp3",
+      "bytes": 64956208,
+      "sha256": "eb5af1ae94cbd7116bee2595b464d6f99b241a1833ef6c6bfd5abdf7e336c311",
+      "url": "https://audio.insularimperium.com/v/eb5af1ae/ch23-the-wakening.mp3",
       "firstPublished": "2026-10-17",
       "pov": [
         [
@@ -619,7 +619,7 @@
           "Liora"
         ],
         [
-          7906.1,
+          7906.2,
           "Sylara"
         ]
       ]
@@ -629,9 +629,9 @@
       "slug": "ch24-the-warm-roads",
       "title": "Chapter Twenty-Four: The Warm Roads",
       "duration": 6866,
-      "bytes": 55013681,
-      "sha256": "f22ee0dd602c9dd583e4fd660e81b431e84d89e0b66dc3e9b906c9e1cf2710c6",
-      "url": "https://audio.insularimperium.com/v/f22ee0dd/ch24-the-warm-roads.mp3",
+      "bytes": 55013873,
+      "sha256": "844266d8413137cf03d1f3d68efa9c700100a937206c79385b300b8e2d3e5f0a",
+      "url": "https://audio.insularimperium.com/v/844266d8/ch24-the-warm-roads.mp3",
       "firstPublished": "2026-10-17",
       "pov": [
         [
@@ -655,7 +655,7 @@
           "Roderic"
         ],
         [
-          5194.8,
+          5194.9,
           "Thalassa"
         ]
       ]
@@ -665,9 +665,9 @@
       "slug": "ch25-every-hull-i-touched",
       "title": "Chapter Twenty-Five: Every Hull I Touched",
       "duration": 10299,
-      "bytes": 82477751,
-      "sha256": "2c47e8dcb98c9494dde6fed10d841091b6ca7fe516dcc5121f49bfe78290abeb",
-      "url": "https://audio.insularimperium.com/v/2c47e8dc/ch25-every-hull-i-touched.mp3",
+      "bytes": 82477559,
+      "sha256": "d09a5bf565c8a25288d9189131f82724d3c82b30ca3a9c0bfd1aca7b3a933c22",
+      "url": "https://audio.insularimperium.com/v/d09a5bf5/ch25-every-hull-i-touched.mp3",
       "firstPublished": "2026-10-17",
       "pov": [
         [
@@ -697,9 +697,9 @@
       "slug": "ch26-a-day-we-can-spare",
       "title": "Chapter Twenty-Six: A Day We Can Spare",
       "duration": 8521,
-      "bytes": 68260532,
-      "sha256": "811e72cbd716483f7ae26e92552e17737572350775c1b6597ae36515dcf58c5f",
-      "url": "https://audio.insularimperium.com/v/811e72cb/ch26-a-day-we-can-spare.mp3",
+      "bytes": 68260340,
+      "sha256": "bd619a6e4873dd69cd98477d5a207b0fe9a306f3becbd4f9d0fdea2035421af5",
+      "url": "https://audio.insularimperium.com/v/bd619a6e/ch26-a-day-we-can-spare.mp3",
       "firstPublished": "2026-10-17",
       "pov": [
         [

@@ -54,8 +54,8 @@
       "title": "Chapter Four: Eat What I Eat",
       "duration": 3065,
       "bytes": 24609512,
-      "sha256": "6bf612eb586b28958caf5e86d30e36d936990c9d94315b13f995970333a3eb32",
-      "url": "https://audio.insularimperium.com/book2/v/6bf612eb/ch04-eat-what-i-eat.mp3",
+      "sha256": "03048c283ee4a0edc58e3880670305c61accf726c7646f3d0ec4cf626000ff90",
+      "url": "https://audio.insularimperium.com/book2/v/03048c28/ch04-eat-what-i-eat.mp3",
       "firstPublished": "2026-11-02",
       "pov": [
         [
@@ -105,9 +105,9 @@
       "slug": "ch07-the-court-way",
       "title": "Chapter Seven: The Court Way",
       "duration": 3682,
-      "bytes": 29548328,
-      "sha256": "66d729645ea2f2d7b9a42fb0c9599f953abc2b6ea32c398b9d280dcc35dd625c",
-      "url": "https://audio.insularimperium.com/book2/v/66d72964/ch07-the-court-way.mp3",
+      "bytes": 29548712,
+      "sha256": "81d2c9d49155c9a4702274066840d5d70e4b3476065a3ee500ebc1bac3212c3b",
+      "url": "https://audio.insularimperium.com/book2/v/81d2c9d4/ch07-the-court-way.mp3",
       "firstPublished": "2026-11-03",
       "pov": [
         [
@@ -125,9 +125,9 @@
       "slug": "ch08-a-body-of-evidence",
       "title": "Chapter Eight: A Body of Evidence",
       "duration": 3478,
-      "bytes": 27911725,
-      "sha256": "07797a0a5b201482417b873358526e09376ea19f27f016db0bbf75d7eca2fc0c",
-      "url": "https://audio.insularimperium.com/book2/v/07797a0a/ch08-a-body-of-evidence.mp3",
+      "bytes": 27911917,
+      "sha256": "2ac0280388904a263e0388ef8641f2136b366e94dc1fb00471d78a4d918ff689",
+      "url": "https://audio.insularimperium.com/book2/v/2ac02803/ch08-a-body-of-evidence.mp3",
       "firstPublished": "2026-11-03",
       "pov": [
         [
@@ -154,8 +154,8 @@
       "title": "Chapter Nine: Here",
       "duration": 2941,
       "bytes": 23618206,
-      "sha256": "9a6292ac308c01432b41ee8e6cea089723ac01faa517656aa45543f28f921f77",
-      "url": "https://audio.insularimperium.com/book2/v/9a6292ac/ch09-here.mp3",
+      "sha256": "80bff274b42f93eafb0b647beb546e8f103443e0df7e1292a35d40808772f62a",
+      "url": "https://audio.insularimperium.com/book2/v/80bff274/ch09-here.mp3",
       "firstPublished": "2026-11-03",
       "pov": [
         [
@@ -269,9 +269,9 @@
       "slug": "ch15-to-be-collected",
       "title": "Chapter Fifteen: To Be Collected",
       "duration": 4628,
-      "bytes": 37115821,
-      "sha256": "6655f08aa10a9fe636bf3aa49a5184c768b9076789fddb488c2701f633aa6f1e",
-      "url": "https://audio.insularimperium.com/book2/v/6655f08a/ch15-to-be-collected.mp3",
+      "bytes": 37116013,
+      "sha256": "662ac9d27021f74c5b99dbbafbd43b45ed0e2315322eff8671702cac0bc040a3",
+      "url": "https://audio.insularimperium.com/book2/v/662ac9d2/ch15-to-be-collected.mp3",
       "firstPublished": "2026-11-04",
       "pov": [
         [
@@ -300,10 +300,10 @@
       "track": 17,
       "slug": "ch17-lamps",
       "title": "Chapter Seventeen: Lamps",
-      "duration": 4003,
-      "bytes": 32109413,
-      "sha256": "3586fefd5670b82abe779d7cec7e5595284acad08271f5baf150677e28260291",
-      "url": "https://audio.insularimperium.com/book2/v/3586fefd/ch17-lamps.mp3",
+      "duration": 4002,
+      "bytes": 32108645,
+      "sha256": "bfe03bd91c7756611461ac2c918fbadd986330206ba52ec3fb1ed64fa8d4a669",
+      "url": "https://audio.insularimperium.com/book2/v/bfe03bd9/ch17-lamps.mp3",
       "firstPublished": "2026-11-04",
       "pov": [
         [
@@ -350,8 +350,8 @@
       "title": "Chapter Twenty: The Named Border",
       "duration": 3495,
       "bytes": 28053037,
-      "sha256": "8a45e43a1891ff41f023dd1221cba2dceae8ed7bf7b07af8491e0106408c299d",
-      "url": "https://audio.insularimperium.com/book2/v/8a45e43a/ch20-the-named-border.mp3",
+      "sha256": "fa945b45bc416aeeb0b5594f61090456595725c1354aebfa8e4d9ff847d1b968",
+      "url": "https://audio.insularimperium.com/book2/v/fa945b45/ch20-the-named-border.mp3",
       "firstPublished": "2026-11-05",
       "pov": [
         [
@@ -381,9 +381,9 @@
       "slug": "ch22-logistics",
       "title": "Chapter Twenty-Two: Logistics",
       "duration": 4421,
-      "bytes": 35458666,
-      "sha256": "df50be16a67effd912c7b21ebfe34b92ce3261685d23852cda2e53dd479be4a7",
-      "url": "https://audio.insularimperium.com/book2/v/df50be16/ch22-logistics.mp3",
+      "bytes": 35459050,
+      "sha256": "fa826a4d209bfa69a2120bb02797f72d1ef43e1a4e0622347833e4a0a8235802",
+      "url": "https://audio.insularimperium.com/book2/v/fa826a4d/ch22-logistics.mp3",
       "firstPublished": "2026-11-05",
       "pov": [
         [
@@ -438,8 +438,8 @@
       "title": "Chapter Twenty-Five: Anchor on Me",
       "duration": 4280,
       "bytes": 34330286,
-      "sha256": "00021bb9f221817a709f38a681dfa1e188d48cde94edd967753a190ea1bfc60a",
-      "url": "https://audio.insularimperium.com/book2/v/00021bb9/ch25-anchor-on-me.mp3",
+      "sha256": "dff3c9eb5df73c42de740fbd219f06be71eeb3d1cd0fbcc84fa84a425c109758",
+      "url": "https://audio.insularimperium.com/book2/v/dff3c9eb/ch25-anchor-on-me.mp3",
       "firstPublished": "2026-11-05",
       "pov": [
         [

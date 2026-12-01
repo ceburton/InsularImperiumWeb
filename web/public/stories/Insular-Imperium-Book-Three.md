@@ -16691,6 +16691,8 @@ He held it against his chest, on the grey oilskin, with the dust coming off on i
 
 Alana did not go nearer. She went back down to the corner, and round, and up by the next lane, which was the long way.
 
+Halfway up it she had to stop. She put her back to a wall and cried, hard, with her mouth shut on it, and it went on longer than she would have allowed anyone else. When it was over her fist was shut tight on the stationer's twist of paper. She opened her hand. The horn inside had not cracked. She smoothed the paper back over it with her thumb, and went on up.
+
 ---
 
 The court was full of sun. The two flags beside the bell-tower lay where the White had laid them back that morning, and somebody had already set a cup of wine on them, full.

@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { feedKey } from '../src/lib/access';
 import book2 from '../src/data/audiobook-book2.json';
 
 const { chapters } = book2;
@@ -45,14 +46,13 @@ test('Book Two keeps its own place, starts in Book One\'s look, and links betwee
 
 test('the Book Two audiobook has its own podcast feed and links back to Book One', async ({ page, request }) => {
   await page.goto('/media/audiobook/book-two');
-  await expect(page.getByRole('link', { name: 'https://www.insularimperium.com/media/audiobook/book-two/feed.xml' })).toBeVisible();
-  await expect(page.locator('link[rel="alternate"][type="application/rss+xml"]')).toHaveAttribute('href', /book-two\/feed\.xml$/);
+  await expect(page.getByRole('link', { name: `https://www.insularimperium.com/media/audiobook/book-two/feed.xml?key=${feedKey('book-two')}` })).toBeVisible();
   await expect(page.getByRole('link', { name: "The Coward's Answer audiobook" })).toHaveAttribute('href', '/media/audiobook');
   await expect(page.getByRole('link', { name: "Read The Heir's Promise" })).toHaveAttribute('href', '/media/story/book-two');
   if (chapters.length) await expect(page.locator('.audiobook-chapters li')).toHaveCount(chapters.length);
   else await expect(page.getByText('The first chapters are being recorded.')).toBeVisible();
 
-  const res = await request.get('/media/audiobook/book-two/feed.xml');
+  const res = await request.get(`/media/audiobook/book-two/feed.xml?key=${feedKey('book-two')}`);
   expect(res.ok()).toBe(true);
   const xml = await res.text();
   expect(xml).toContain('<title>Insular Imperium: The Heir&apos;s Promise</title>');

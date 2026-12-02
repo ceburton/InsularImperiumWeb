@@ -63,6 +63,10 @@ Root scripts proxy into `web/`:
 - `npm run start` - Start production server
 - `npm run lint` - Run ESLint
 
+## The password on the books
+
+The reader, the audiobook pages, the podcast feeds and the MP3s need a password (`BOOK_PASSWORD`). How it works and how to turn it on: [docs/book-password.md](docs/book-password.md).
+
 ## Build and deploy
 
 The app is deployed on **Vercel**. Push to the `main` branch to trigger automatic deployment. Preview deployments are off: `web/vercel.json` skips any build Vercel marks as a preview or that is not from `main` (and builds when it cannot tell), so test a branch locally (`npm run build && npm run start` in `web`) before merging.

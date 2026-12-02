@@ -1,12 +1,17 @@
+import { privateFeedUrl } from '@/lib/access';
 import { audiobook } from '@/lib/audiobook';
 import type { Book } from '@/lib/books';
+import { feedExpiry, signChapters } from '@/lib/bunnyToken';
 
-// Podcast feed for one book's audiobook, rebuilt on every deploy. Episode guids are chapter slugs (with a prefix
+// Podcast feed for one book's audiobook, built on every request of its private link (?key=, see access.ts) with
+// MP3 links signed for Bunny for at least 30 days. Episode guids are chapter slugs (with a prefix
 // per book) and never change, so a regenerated chapter replaces its episode (new enclosure URL) instead of appearing twice.
 const escape = (text: string) => text.replace(/[<>&'"]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;' })[c]!);
 
 export function podcastFeed(source: Book) {
-  const { book, chapters } = audiobook(source);
+  const { book, chapters: unsigned } = audiobook(source);
+  const chapters = signChapters(unsigned, feedExpiry());
+  const feedUrl = privateFeedUrl(book.feedUrl, book.id);
   const items = chapters.map(c => `    <item>
       <title>${escape(c.title)}</title>
       <description>${escape(`${c.title}. Chapter ${c.track} of ${chapters.length} of ${book.title}. ${book.narration}`)}</description>
@@ -23,7 +28,7 @@ export function podcastFeed(source: Book) {
   <channel>
     <title>${escape(book.title)}</title>
     <link>${book.pageUrl}</link>
-    <atom:link href="${book.feedUrl}" rel="self" type="application/rss+xml"/>
+    <atom:link href="${escape(feedUrl)}" rel="self" type="application/rss+xml"/>
     <description>${escape(`${book.summary} ${book.narration}`)}</description>
     <language>en</language>
     <copyright>© ${new Date().getFullYear()} ${escape(book.author)}</copyright>
@@ -38,5 +43,5 @@ ${items}
   </channel>
 </rss>
 `;
-  return new Response(xml, { headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' } });
+  return new Response(xml, { headers: { 'Content-Type': 'application/rss+xml; charset=utf-8', 'Cache-Control': 'private, no-store', 'X-Robots-Tag': 'noindex' } });
 }

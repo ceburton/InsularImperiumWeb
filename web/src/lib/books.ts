@@ -5,7 +5,8 @@ import book2Audio from '@/data/audiobook-book2.json';
 import book3Audio from '@/data/audiobook-book3.json';
 
 // pov: [seconds, name] for each point-of-view switch, from the generator's manifest.json cues.
-export type AudiobookChapter = Omit<(typeof book1Audio.chapters)[number], 'pov'> & { pov?: [number, string][] };
+// downloadUrl: the signed download link, set when the page signs the links (bunnyToken.ts).
+export type AudiobookChapter = Omit<(typeof book1Audio.chapters)[number], 'pov'> & { pov?: [number, string][]; downloadUrl?: string };
 
 const site = 'https://www.insularimperium.com';
 
@@ -27,7 +28,7 @@ export const books = [
     subtitle: 'The Coward\'s Answer',
     title: 'Insular Imperium: The Coward\'s Answer',
     summary: 'The story behind Insular Imperium, read aloud chapter by chapter. The bells ring across Aeridor, a prince wakes in the Drowned Lantern, and a war for the islands begins.',
-    storyFile: 'public/stories/Insular-Imperium.md',
+    storyFile: 'content/stories/Insular-Imperium.md',
     readerPath: '/media/story',
     audioPath: '/media/audiobook',
     readerKey: 'insular-reader-v2',
@@ -49,7 +50,7 @@ export const books = [
     subtitle: "The Heir's Promise",
     title: "Insular Imperium: The Heir's Promise",
     summary: 'The second book of Insular Imperium, read aloud chapter by chapter. After the Teeth, the quarter’s accounts come due at the Obsidian Spire.',
-    storyFile: 'public/stories/Insular-Imperium-Book-Two.md',
+    storyFile: 'content/stories/Insular-Imperium-Book-Two.md',
     readerPath: '/media/story/book-two',
     audioPath: '/media/audiobook/book-two',
     readerKey: 'insular-reader-book2-v1',
@@ -70,7 +71,7 @@ export const books = [
     subtitle: "The King's Table",
     title: "Insular Imperium: The King's Table",
     summary: 'The third book of Insular Imperium, read aloud chapter by chapter as it is written. A crown waits in Aeridor, and a round table waits for the rulers who would sit at it as equals.',
-    storyFile: 'public/stories/Insular-Imperium-Book-Three.md',
+    storyFile: 'content/stories/Insular-Imperium-Book-Three.md',
     readerPath: '/media/story/book-three',
     audioPath: '/media/audiobook/book-three',
     readerKey: 'insular-reader-book3-v1',

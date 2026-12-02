@@ -17351,11 +17351,11 @@ Marcus let the hall be still before he spoke.
 
 Alana thought of Lucan's brother in his chair in the cold room, who had wept at plays.
 
-"No more do they laugh," said Marcus. "You can't have joy and happiness without pain and suffering, any more than you can have the day without the night. Laughter means nothing in a world without tears. Nor does a feast, or a song, or a book, or anything else we ever reached for."
+"No more do they laugh," said Marcus. "Or sing, or sit down to a feast, or read a book to the end to see how it comes out. There's no having the one without the other."
 
 In the doorway Faelar brought his other foot in off the step.
 
-"To be human is to struggle, as a people or as one man alone. It's how we live. In a world where everything's provided, or nothing's wanted, we stop being human, and become something else. Something less." He was quiet a moment. "And then nothing at all."
+"We're made to struggle, as a people or one man alone. Give us everything, or teach us to want nothing, and we stop being what we are." He was quiet a moment. "And then we stop."
 
 Liora stood up among the cohort. She did not come down.
 
@@ -17421,7 +17421,7 @@ Marcus looked at him.
 
 By the door-post, Roderic coughed.
 
-"The war taught me some hard truths," said Marcus. "Most of them about myself. Alana made a better man of me. So did everyone round me, as if they were hammer blows on stubborn steel that was never quite hot enough, lying on a cold hard anvil." He was quiet a moment. "They're still at it."
+"The war taught me some hard truths, my lord, most of them about myself. Alana made a better man of me, and so did everyone round me. It took a great deal of hammering." He was quiet a moment. "They're still at it."
 
 The Marshal pressed the bull's head of his ring into the heel of his hand.
 

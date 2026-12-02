@@ -17373,6 +17373,12 @@ Alana turned the day-book to the light. Under the rule of Lucan's form was a lin
 
 "*Kill what lives,*" said Kolbrand. "That was his word, on every one his clerks stood up." He looked along the tiers: the halls in their steel, the wood, the clans packed close on their bench, the cohort up to the brackets, every one of them breathing. "And here we sit."
 
+A man at the back of the north shore's line spoke without being asked. "My children ate," he said. "Every winter. Under him."
+
+Nobody answered him.
+
+After a while he said, "Murder," and the woman beside him put her hand on his arm.
+
 "Then say what it was," said Marcus. "The halls first."
 
 "Murder," said Kolbrand.

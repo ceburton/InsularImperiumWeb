@@ -4,6 +4,7 @@ import { test, expect, type Page } from '@playwright/test';
 import data from '../src/data/audiobook.json';
 import book2 from '../src/data/audiobook-book2.json';
 import book3 from '../src/data/audiobook-book3.json';
+import { feedKey } from '../src/lib/access';
 import type { AudiobookChapter } from '../src/lib/audiobook';
 import { runtime } from '../src/lib/runtime';
 
@@ -15,6 +16,10 @@ test.beforeEach(async ({ page }) => {
   await page.route('https://audio.insularimperium.com/**', route => route.fulfill({ body: tone, contentType: 'audio/mpeg' }));
 });
 
+// A chapter link signed for Bunny: the file's URL, a token, any parameters, then the expiry.
+const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const signed = (start: string, rest: string) => new RegExp(`^${escape(start)}[\\w-]+${escape(rest)}\\d+$`);
+
 const saved = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem('insular-audiobook-v1') || 'null'));
 const bar = (page: Page) => page.getByRole('region', { name: 'Audio player' });
 
@@ -22,9 +27,8 @@ test('lists every chapter with downloads and the podcast feed', async ({ page })
   await page.goto('/media/audiobook');
   await expect(page.getByRole('heading', { level: 1, name: "Insular Imperium: The Coward's Answer" })).toBeVisible();
   await expect(page.locator('.audiobook-chapters li')).toHaveCount(chapters.length);
-  await expect(page.getByRole('link', { name: new RegExp(`Download ${chapters[0].title}`) })).toHaveAttribute('href', `${chapters[0].url}?download=1`);
-  await expect(page.getByRole('link', { name: 'https://www.insularimperium.com/media/audiobook/feed.xml' })).toBeVisible();
-  await expect(page.locator('link[rel="alternate"][type="application/rss+xml"]')).toHaveAttribute('href', /feed\.xml$/);
+  await expect(page.getByRole('link', { name: new RegExp(`Download ${chapters[0].title}`) })).toHaveAttribute('href', signed(`${chapters[0].url}?token=`, '&download=1&expires='));
+  await expect(page.getByRole('link', { name: `https://www.insularimperium.com/media/audiobook/feed.xml?key=${feedKey('book-one')}` })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Start listening' })).toBeVisible();
 });
 
@@ -117,7 +121,7 @@ test('sleep at end of chapter stops there, and Play then starts the next chapter
   await bar(page).getByRole('button', { name: 'Play', exact: true }).click();
   await expect(bar(page).getByRole('button', { name: 'Pause', exact: true })).toBeVisible();
   await expect.poll(() => page.evaluate(() => document.querySelector('audio')!.currentTime)).toBeGreaterThan(0.5);
-  expect(await page.evaluate(() => document.querySelector('audio')!.src)).toBe(chapters[1].url);
+  expect(await page.evaluate(() => document.querySelector('audio')!.src)).toMatch(signed(`${chapters[1].url}?token=`, '&expires='));
 });
 
 test('the player shows whose point of view is being read', async ({ page }) => {
@@ -136,7 +140,7 @@ test('a regenerated chapter resumes at the same proportion and says so', async (
 });
 
 test('the podcast feed lists every chapter in order with exact file sizes', async ({ request }) => {
-  const res = await request.get('/media/audiobook/feed.xml');
+  const res = await request.get(`/media/audiobook/feed.xml?key=${feedKey('book-one')}`);
   expect(res.headers()['content-type']).toContain('application/rss+xml');
   const xml = await res.text();
   expect(xml).toContain('<itunes:type>serial</itunes:type>');
@@ -144,7 +148,7 @@ test('the podcast feed lists every chapter in order with exact file sizes', asyn
   expect(items).toHaveLength(chapters.length);
   items.forEach((item, i) => {
     expect(item).toContain(`<itunes:episode>${chapters[i].track}</itunes:episode>`);
-    expect(item).toContain(`<enclosure url="${chapters[i].url}" length="${chapters[i].bytes}" type="audio/mpeg"/>`);
+    expect(item).toMatch(new RegExp(`<enclosure url="${escape(chapters[i].url)}\\?token=[\\w-]+&amp;expires=\\d+" length="${chapters[i].bytes}" type="audio/mpeg"/>`));
     expect(item).toContain(`<guid isPermaLink="false">insular-imperium-audiobook-${chapters[i].slug}</guid>`);
   });
 });

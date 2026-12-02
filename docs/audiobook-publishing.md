@@ -4,7 +4,7 @@ How to regenerate audiobook chapters and put them live on insularimperium.com.
 
 ## After editing the story: one command
 
-The generator reads the story-bible chapters in `C:\Users\GameOn\Projects\GridGeneral\documentation\story-bible\chapters\`, **not** the website reader file (`web/public/stories/Insular-Imperium.md`). Once you've finished editing those chapters, run this in `web`:
+The generator reads the story-bible chapters in `C:\Users\GameOn\Projects\GridGeneral\documentation\story-bible\chapters\`, **not** the website reader file (`web/content/stories/Insular-Imperium.md`). Once you've finished editing those chapters, run this in `web`:
 
 ```
 npm run audio:release

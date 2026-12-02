@@ -278,7 +278,7 @@ export default function AudiobookPlayer({ chapters, book, others }: { chapters: 
                       {heard > 0 && !place?.done && <span className="audiobook-progress"><span style={{ width: `${Math.min(100, (heard / c.duration) * 100)}%` }} /></span>}
                     </span>
                   </button>
-                  <a className="audiobook-download" href={`${c.url}?download=1`} download aria-label={`Download ${c.title} (MP3, ${Math.round(c.bytes / 1048576)} MB)`} title="Download MP3">{icons.download}</a>
+                  <a className="audiobook-download" href={c.downloadUrl ?? `${c.url}?download=1`} download aria-label={`Download ${c.title} (MP3, ${Math.round(c.bytes / 1048576)} MB)`} title="Download MP3">{icons.download}</a>
                 </li>
               );
             })}
@@ -287,7 +287,7 @@ export default function AudiobookPlayer({ chapters, book, others }: { chapters: 
 
         <section className="audiobook-subscribe" aria-labelledby="subscribe-title">
           <h2 id="subscribe-title" className="audiobook-heading">Listen in your podcast app</h2>
-          <p>Every chapter is also published as a podcast episode, so you can download them for offline listening and pick up where you left off in the app you already use.</p>
+          <p>Every chapter is also published as a podcast episode, so you can download them for offline listening and pick up where you left off in the app you already use.{book.feedUrl.includes('?key=') && ' This feed link is your own key to the audiobook, so please keep it to yourself.'}</p>
           <div className="audiobook-links">
             {directories.map(([name, url]) => <a key={name} href={url}>{name}</a>)}
             <a href={`podcast://${book.feedUrl.replace(/^https:\/\//, '')}`}>Open in Apple Podcasts</a>

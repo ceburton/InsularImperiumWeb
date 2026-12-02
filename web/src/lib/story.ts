@@ -1,4 +1,4 @@
-// Splits a compiled reading file (public/stories/*.md, written by `npm run story:sync`) into chapters.
+// Splits a compiled reading file (content/stories/*.md, written by `npm run story:sync`) into chapters.
 // Each page reads its own file with a literal path, so Vercel's file tracing bundles only that file:
 // a path built from a variable makes it bundle the whole project (over the 250 MB function limit).
 export function splitChapters(story: string) {

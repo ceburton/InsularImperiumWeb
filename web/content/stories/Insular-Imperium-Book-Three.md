@@ -17583,7 +17583,7 @@ It was her father's question. Lord Mela put it every evening at lamp-lighting at
 
 "I'm eating," said the king, and the cohort's end of the table laughed, because every one of them had been asked.
 
-Gaius did not laugh. He was looking at her, at the candle on the side of her face and her hair put up in a way that was not going to last the evening, and thinking of Corvus on the night of the feast, when she had come down the cohort's line in Tappo's red cap, dancing, from man to man, until she came to him. He had said the only thing in his head, which was that his dreams just kept coming true. The cohort had not let him forget it. He had not wanted them to.
+Gaius did not laugh. He was looking at her, at the candle on the side of her face and her hair put up in a way that was not going to last the evening, and thinking of Corvus on the night of the feast, when she had come down the cohort's line in Tappo's red cap, dancing, from man to man, until she came to him, and took both his hands, and said that her dreams just kept coming true. He had asked her which. She had said this one. He had not forgotten it, and he did not mean to.
 
 "And Gaius," said the king, "who built me a gate at Cyrene with a thief's name in the mortar."
 

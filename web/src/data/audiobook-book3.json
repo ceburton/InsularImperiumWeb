@@ -508,10 +508,10 @@
       "track": 30,
       "slug": "ch30-the-kings-table",
       "title": "Chapter Thirty: The King's Table",
-      "duration": 2960,
-      "bytes": 23769899,
-      "sha256": "11b0751825c73b6874e33ff9921978c41ce64214fe36f283f067802ed4c38bc8",
-      "url": "https://audio.insularimperium.com/book3/v/11b07518/ch30-the-kings-table.mp3",
+      "duration": 3531,
+      "bytes": 28338731,
+      "sha256": "3fdf1c62c9d1d457aa1c7315e854b82e70cc2e951e3db4cfbc01f74fe4a1c56c",
+      "url": "https://audio.insularimperium.com/book3/v/3fdf1c62/ch30-the-kings-table.mp3",
       "firstPublished": "2026-12-01",
       "pov": [
         [
@@ -519,7 +519,39 @@
           "Marcus"
         ],
         [
-          679,
+          219.1,
+          "Alana"
+        ],
+        [
+          1520.2,
+          "Marcus"
+        ],
+        [
+          1844.1,
+          "Gaius"
+        ],
+        [
+          2060.1,
+          "Felix"
+        ],
+        [
+          2285.4,
+          "Rusca"
+        ],
+        [
+          2530.3,
+          "Domitia"
+        ],
+        [
+          2784.5,
+          "Rufo"
+        ],
+        [
+          2950,
+          "Valeria"
+        ],
+        [
+          3152.9,
           "Alana"
         ]
       ]

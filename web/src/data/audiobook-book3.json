@@ -4,10 +4,10 @@
       "track": 1,
       "slug": "ch01-the-hours-after",
       "title": "Chapter One: The Hours After",
-      "duration": 2767,
-      "bytes": 22225638,
-      "sha256": "26c77477c8bacb8bae393f2bb6ca907f313f0d5797a114ab2cf3a64d477ae499",
-      "url": "https://audio.insularimperium.com/book3/v/26c77477/ch01-the-hours-after.mp3",
+      "duration": 2752,
+      "bytes": 22103718,
+      "sha256": "e67f82aad7d555e5d572a4d3dda5f61a5d56ca4c80465f54dcc097143f4ba281",
+      "url": "https://audio.insularimperium.com/book3/v/e67f82aa/ch01-the-hours-after.mp3",
       "firstPublished": "2026-11-20",
       "pov": [
         [
@@ -20,10 +20,10 @@
       "track": 2,
       "slug": "ch02-sister-domitia",
       "title": "Chapter Two: Sister Domitia",
-      "duration": 3690,
-      "bytes": 29605733,
-      "sha256": "9b7bf3871ea0243b1a02cece809dd0b8a01c93e037410e791aca59cf72c65dbb",
-      "url": "https://audio.insularimperium.com/book3/v/9b7bf387/ch02-sister-domitia.mp3",
+      "duration": 3667,
+      "bytes": 29425637,
+      "sha256": "9007b8bd22592a9f996b452231fec0823f667be8df2d98b2c8e9ca0c088563dc",
+      "url": "https://audio.insularimperium.com/book3/v/9007b8bd/ch02-sister-domitia.mp3",
       "firstPublished": "2026-11-20",
       "pov": [
         [
@@ -36,10 +36,10 @@
       "track": 3,
       "slug": "ch03-a-vow-is-a-house",
       "title": "Chapter Three: A Vow Is a House",
-      "duration": 3456,
-      "bytes": 27737961,
-      "sha256": "233e96b64e2f1d9f821d1ab2ce075523351a09f5eca72858bb5d9e90d1c45985",
-      "url": "https://audio.insularimperium.com/book3/v/233e96b6/ch03-a-vow-is-a-house.mp3",
+      "duration": 3452,
+      "bytes": 27701673,
+      "sha256": "56e2aa7ceab1a3229a0892f11f33e15f8325a54e59ace320be17a9ff189f01a9",
+      "url": "https://audio.insularimperium.com/book3/v/56e2aa7c/ch03-a-vow-is-a-house.mp3",
       "firstPublished": "2026-11-20",
       "pov": [
         [
@@ -52,10 +52,10 @@
       "track": 4,
       "slug": "ch04-the-third-volume",
       "title": "Chapter Four: The Third Volume",
-      "duration": 3591,
-      "bytes": 28820648,
-      "sha256": "6d280c2dccf4d2659c8ab9f198ee6148ea5f970543edeb2b28f99344bb0df8c6",
-      "url": "https://audio.insularimperium.com/book3/v/6d280c2d/ch04-the-third-volume.mp3",
+      "duration": 3589,
+      "bytes": 28802600,
+      "sha256": "3ce0796635560c6c70c964969ce184c105eaecb1b737091f449b4699159b3b66",
+      "url": "https://audio.insularimperium.com/book3/v/3ce07966/ch04-the-third-volume.mp3",
       "firstPublished": "2026-11-20",
       "pov": [
         [
@@ -68,10 +68,10 @@
       "track": 5,
       "slug": "ch05-the-king-laughs",
       "title": "Chapter Five: The King Laughs",
-      "duration": 3494,
-      "bytes": 28041895,
-      "sha256": "b84fe1e70d1cb1aa91200c480d1cebbdfb3405cb95eb4d891e32b21c2edf5547",
-      "url": "https://audio.insularimperium.com/book3/v/b84fe1e7/ch05-the-king-laughs.mp3",
+      "duration": 3467,
+      "bytes": 27828583,
+      "sha256": "9844acab4d803313df190fbf908bd52a7609da9e7858a95d6153218700cff765",
+      "url": "https://audio.insularimperium.com/book3/v/9844acab/ch05-the-king-laughs.mp3",
       "firstPublished": "2026-11-20",
       "pov": [
         [
@@ -84,10 +84,10 @@
       "track": 6,
       "slug": "ch06-cast-out",
       "title": "Chapter Six: Cast Out",
-      "duration": 2826,
-      "bytes": 22693535,
-      "sha256": "c8b73615573b31ad30292eb08ef608f1ca9d6a185bd3000ae94781c352b989a1",
-      "url": "https://audio.insularimperium.com/book3/v/c8b73615/ch06-cast-out.mp3",
+      "duration": 2800,
+      "bytes": 22488095,
+      "sha256": "19bfd66f78f7dc66b81ab0be75cd4da855b38e1ff108c6ef158ff3cbe067dbb8",
+      "url": "https://audio.insularimperium.com/book3/v/19bfd66f/ch06-cast-out.mp3",
       "firstPublished": "2026-11-21",
       "pov": [
         [
@@ -95,7 +95,7 @@
           "Gaius"
         ],
         [
-          1697,
+          1666.2,
           "Marcus"
         ]
       ]
@@ -104,10 +104,10 @@
       "track": 7,
       "slug": "ch07-royal-blood",
       "title": "Chapter Seven: Royal Blood",
-      "duration": 3152,
-      "bytes": 25301476,
-      "sha256": "e8a746f11f50253f7dee09d491ff369bdbcf64643258e70f823b51fac17c98ed",
-      "url": "https://audio.insularimperium.com/book3/v/e8a746f1/ch07-royal-blood.mp3",
+      "duration": 3158,
+      "bytes": 25353700,
+      "sha256": "3b5bf51fc58c71804efb5f9ad3e520c5f5b98b28c5814270a369fcdc529fe2c2",
+      "url": "https://audio.insularimperium.com/book3/v/3b5bf51f/ch07-royal-blood.mp3",
       "firstPublished": "2026-11-21",
       "pov": [
         [
@@ -124,10 +124,10 @@
       "track": 8,
       "slug": "ch08-twice",
       "title": "Chapter Eight: Twice",
-      "duration": 3353,
-      "bytes": 26911198,
-      "sha256": "dd22768e7aea878222b0390da9a037bed3eabd76ea0b46e485bdaf3337685ef6",
-      "url": "https://audio.insularimperium.com/book3/v/dd22768e/ch08-twice.mp3",
+      "duration": 3350,
+      "bytes": 26887006,
+      "sha256": "da8576b34843fe790932ea19287e2813c981981122d082e254114ec45c00e8d1",
+      "url": "https://audio.insularimperium.com/book3/v/da8576b3/ch08-twice.mp3",
       "firstPublished": "2026-11-21",
       "pov": [
         [
@@ -140,10 +140,10 @@
       "track": 9,
       "slug": "ch09-the-hand",
       "title": "Chapter Nine: The Hand",
-      "duration": 2739,
-      "bytes": 22004448,
-      "sha256": "a99dd1ef2444ab14a2b825019e0d205e53e6b703b427221fc2e310fe40e6e366",
-      "url": "https://audio.insularimperium.com/book3/v/a99dd1ef/ch09-the-hand.mp3",
+      "duration": 2728,
+      "bytes": 21911904,
+      "sha256": "a7f651bae06da99e0d02ff7f70d8fa857b163530a56f3d56383a4192be193897",
+      "url": "https://audio.insularimperium.com/book3/v/a7f651ba/ch09-the-hand.mp3",
       "firstPublished": "2026-11-21",
       "pov": [
         [
@@ -156,10 +156,10 @@
       "track": 10,
       "slug": "ch10-the-rope",
       "title": "Chapter Ten: The Rope",
-      "duration": 3366,
-      "bytes": 27016032,
-      "sha256": "3c50d3f4a42dd04a9ca8e35274c71a19c13b2faabced83f7813f17c4b44b3abd",
-      "url": "https://audio.insularimperium.com/book3/v/3c50d3f4/ch10-the-rope.mp3",
+      "duration": 3351,
+      "bytes": 26893536,
+      "sha256": "2f2195cfe628034cf17806c4ca669a1cb6557311129dd7a1d4111137e600fb58",
+      "url": "https://audio.insularimperium.com/book3/v/2f2195cf/ch10-the-rope.mp3",
       "firstPublished": "2026-11-21",
       "pov": [
         [
@@ -172,10 +172,10 @@
       "track": 11,
       "slug": "ch11-eat",
       "title": "Chapter Eleven: Eat",
-      "duration": 2814,
-      "bytes": 22604830,
-      "sha256": "ce75a69f46a06a06bb65995767d4fb181bf07913066b28b81a2cf7a5351f7e00",
-      "url": "https://audio.insularimperium.com/book3/v/ce75a69f/ch11-eat.mp3",
+      "duration": 2819,
+      "bytes": 22642078,
+      "sha256": "c05c669ace580a70eae3b74ea97c7ca978301b5fe5f613f5615215c8f71b6d92",
+      "url": "https://audio.insularimperium.com/book3/v/c05c669a/ch11-eat.mp3",
       "firstPublished": "2026-11-21",
       "pov": [
         [
@@ -183,7 +183,7 @@
           "Aurelian"
         ],
         [
-          1236.8,
+          1244.9,
           "Marcus"
         ]
       ]
@@ -192,10 +192,10 @@
       "track": 12,
       "slug": "ch12-a-time-and-place",
       "title": "Chapter Twelve: A Time and Place",
-      "duration": 2634,
-      "bytes": 21160811,
-      "sha256": "7bb280f4568a0128f48714b2f502ce4e4da63985a5fa6d7ce94600ee4501874f",
-      "url": "https://audio.insularimperium.com/book3/v/7bb280f4/ch12-a-time-and-place.mp3",
+      "duration": 2628,
+      "bytes": 21112427,
+      "sha256": "30361fdd99ebd44cc4dcaf7bb679f812236d529bba583f24e3265df5bf6cb995",
+      "url": "https://audio.insularimperium.com/book3/v/30361fdd/ch12-a-time-and-place.mp3",
       "firstPublished": "2026-11-22",
       "pov": [
         [
@@ -208,10 +208,10 @@
       "track": 13,
       "slug": "ch13-on-the-books",
       "title": "Chapter Thirteen: On the Books",
-      "duration": 2589,
-      "bytes": 20804265,
-      "sha256": "92f7000932fc8ec013e51f95132419ec710f1c797b9cfecbe92dd0eaefbc31c5",
-      "url": "https://audio.insularimperium.com/book3/v/92f70009/ch13-on-the-books.mp3",
+      "duration": 2593,
+      "bytes": 20829993,
+      "sha256": "2a26d72c8238d3eeb4afba04316e4e54094fe4a98fe1724ac183b03f6138509c",
+      "url": "https://audio.insularimperium.com/book3/v/2a26d72c/ch13-on-the-books.mp3",
       "firstPublished": "2026-11-22",
       "pov": [
         [
@@ -228,10 +228,10 @@
       "track": 14,
       "slug": "ch14-eight",
       "title": "Chapter Fourteen: Eight",
-      "duration": 3145,
-      "bytes": 25248098,
-      "sha256": "eba86f9410887246e188ec4a093b63c8878825976b042fc168ce539066ea7092",
-      "url": "https://audio.insularimperium.com/book3/v/eba86f94/ch14-eight.mp3",
+      "duration": 3136,
+      "bytes": 25173602,
+      "sha256": "f776d2dae70c02ba1cbe932647dceaf8bf62a4fdcbcc11833e695941196f4106",
+      "url": "https://audio.insularimperium.com/book3/v/f776d2da/ch14-eight.mp3",
       "firstPublished": "2026-11-22",
       "pov": [
         [
@@ -244,10 +244,10 @@
       "track": 15,
       "slug": "ch15-prisoners-first",
       "title": "Chapter Fifteen: Prisoners First",
-      "duration": 2592,
-      "bytes": 20828075,
-      "sha256": "e2512909022c447d3296be8169d4ccb40ca27ecbfcfcf7ff996c2d3c3743c324",
-      "url": "https://audio.insularimperium.com/book3/v/e2512909/ch15-prisoners-first.mp3",
+      "duration": 2575,
+      "bytes": 20689067,
+      "sha256": "e104014cc57895ffdd51de8d82948e8430dba24948c083e0aa4ba19bb9e41d83",
+      "url": "https://audio.insularimperium.com/book3/v/e104014c/ch15-prisoners-first.mp3",
       "firstPublished": "2026-11-22",
       "pov": [
         [
@@ -260,10 +260,10 @@
       "track": 16,
       "slug": "ch16-choose",
       "title": "Chapter Sixteen: Choose",
-      "duration": 2637,
-      "bytes": 21181730,
-      "sha256": "b5f0b2b6784d3693bad59c15ed746894e6b363da33392f3f7887e6c44a892540",
-      "url": "https://audio.insularimperium.com/book3/v/b5f0b2b6/ch16-choose.mp3",
+      "duration": 2631,
+      "bytes": 21135842,
+      "sha256": "32b691c1b6d6bd091e434052a7c0337f7d37850539a26ecd6abef09bc78e6303",
+      "url": "https://audio.insularimperium.com/book3/v/32b691c1/ch16-choose.mp3",
       "firstPublished": "2026-11-22",
       "pov": [
         [
@@ -276,10 +276,10 @@
       "track": 17,
       "slug": "ch17-excellent-hinges",
       "title": "Chapter Seventeen: Excellent Hinges",
-      "duration": 3459,
-      "bytes": 27762926,
-      "sha256": "30bb3d27b84c9b1420f68a363c8b9977fc5dfbbb7c4523d75a748498889b79e9",
-      "url": "https://audio.insularimperium.com/book3/v/30bb3d27/ch17-excellent-hinges.mp3",
+      "duration": 3461,
+      "bytes": 27776942,
+      "sha256": "9f8cf336e8ab8f8ab7c5739d45e3a45847fab9945bdb3e3bb06d4f5aaae26d35",
+      "url": "https://audio.insularimperium.com/book3/v/9f8cf336/ch17-excellent-hinges.mp3",
       "firstPublished": "2026-11-23",
       "pov": [
         [
@@ -291,15 +291,15 @@
           "Gaius"
         ],
         [
-          2564.3,
+          2566.8,
           "Marcus"
         ],
         [
-          3039.2,
+          3041,
           "Alana"
         ],
         [
-          3332.9,
+          3334.7,
           "Gaius"
         ]
       ]
@@ -308,10 +308,10 @@
       "track": 18,
       "slug": "ch18-the-sum",
       "title": "Chapter Eighteen: The Sum",
-      "duration": 2656,
-      "bytes": 21336676,
-      "sha256": "5dbcc7b5dfb92a99273c7f3e7753f28fbf295066f378232495d335b13ae4dadd",
-      "url": "https://audio.insularimperium.com/book3/v/5dbcc7b5/ch18-the-sum.mp3",
+      "duration": 2661,
+      "bytes": 21379108,
+      "sha256": "95d3c7e7d11935c601b53c4d4b4e04242327fec87f7bbdcbdde4f47e18f91dbb",
+      "url": "https://audio.insularimperium.com/book3/v/95d3c7e7/ch18-the-sum.mp3",
       "firstPublished": "2026-11-23",
       "pov": [
         [
@@ -324,10 +324,10 @@
       "track": 19,
       "slug": "ch19-the-settling",
       "title": "Chapter Nineteen: The Settling",
-      "duration": 2915,
-      "bytes": 23411817,
-      "sha256": "8e4edb00fc67ef9f0881cedb23cbb16755e02b60aff525a793be3c9a9e71f511",
-      "url": "https://audio.insularimperium.com/book3/v/8e4edb00/ch19-the-settling.mp3",
+      "duration": 2922,
+      "bytes": 23461929,
+      "sha256": "aae6fdc09d2faf2c7d749f422b42598a6c7502cb17ae18b8ec08124ad07893ae",
+      "url": "https://audio.insularimperium.com/book3/v/aae6fdc0/ch19-the-settling.mp3",
       "firstPublished": "2026-11-23",
       "pov": [
         [
@@ -340,10 +340,10 @@
       "track": 20,
       "slug": "ch20-midwinter",
       "title": "Chapter Twenty: Midwinter",
-      "duration": 2754,
-      "bytes": 22124260,
-      "sha256": "df38739be81edbc972b2e37b74bceab81f30850486d75db08e7e6729720b6671",
-      "url": "https://audio.insularimperium.com/book3/v/df38739b/ch20-midwinter.mp3",
+      "duration": 2758,
+      "bytes": 22150372,
+      "sha256": "792ddf5c8e58545880f2dc2cbbd7cf6c4ba498e724aff06ef5749a3cbf86215a",
+      "url": "https://audio.insularimperium.com/book3/v/792ddf5c/ch20-midwinter.mp3",
       "firstPublished": "2026-11-24",
       "pov": [
         [
@@ -356,10 +356,10 @@
       "track": 21,
       "slug": "ch21-leave-granted",
       "title": "Chapter Twenty-One: Leave Granted",
-      "duration": 2612,
-      "bytes": 20983788,
-      "sha256": "e4474cfac87b670613818685538bb370bca2b4eb1623e4c575868944dec3f314",
-      "url": "https://audio.insularimperium.com/book3/v/e4474cfa/ch21-leave-granted.mp3",
+      "duration": 2608,
+      "bytes": 20951916,
+      "sha256": "b9e79c6e368f71f440022b15a570b7268822b338f530dbe8b08057d243da1f92",
+      "url": "https://audio.insularimperium.com/book3/v/b9e79c6e/ch21-leave-granted.mp3",
       "firstPublished": "2026-11-24",
       "pov": [
         [
@@ -372,10 +372,10 @@
       "track": 22,
       "slug": "ch22-the-first-page",
       "title": "Chapter Twenty-Two: The First Page",
-      "duration": 2465,
-      "bytes": 19810477,
-      "sha256": "c38fed535fc27b1167f083f6922ac0556d763cd8051de3a64fc92fc4c36a6ac8",
-      "url": "https://audio.insularimperium.com/book3/v/c38fed53/ch22-the-first-page.mp3",
+      "duration": 2464,
+      "bytes": 19804141,
+      "sha256": "8093e45a7c6820de68b4bb30ed313d75be16a4c267f33e0fc8300d27958220fd",
+      "url": "https://audio.insularimperium.com/book3/v/8093e45a/ch22-the-first-page.mp3",
       "firstPublished": "2026-11-24",
       "pov": [
         [
@@ -388,10 +388,10 @@
       "track": 23,
       "slug": "ch23-the-toll",
       "title": "Chapter Twenty-Three: The Toll",
-      "duration": 2928,
-      "bytes": 23515497,
-      "sha256": "690a840e576e5f0fc44d8d44e0f759a16c0225170ab7fb531d5d3d936550dd4e",
-      "url": "https://audio.insularimperium.com/book3/v/690a840e/ch23-the-toll.mp3",
+      "duration": 2936,
+      "bytes": 23577897,
+      "sha256": "2a7a716d823c036938d51e3c99d48e0402640aac6c53f5e8e2ae9d8a1ef2aab6",
+      "url": "https://audio.insularimperium.com/book3/v/2a7a716d/ch23-the-toll.mp3",
       "firstPublished": "2026-11-24",
       "pov": [
         [
@@ -404,10 +404,10 @@
       "track": 24,
       "slug": "ch24-lessa",
       "title": "Chapter Twenty-Four: Lessa",
-      "duration": 2656,
-      "bytes": 21333797,
-      "sha256": "19fdc043d79b43e0ec905fc64850748bcdf6ea2d07a7411fd74d8fd330e925a7",
-      "url": "https://audio.insularimperium.com/book3/v/19fdc043/ch24-lessa.mp3",
+      "duration": 2626,
+      "bytes": 21098597,
+      "sha256": "55b2b847820f7bb6f1105460da75791effaaec9c6e9c352acbe2165e6d6b5536",
+      "url": "https://audio.insularimperium.com/book3/v/55b2b847/ch24-lessa.mp3",
       "firstPublished": "2026-11-24",
       "pov": [
         [
@@ -415,7 +415,7 @@
           "Gaius"
         ],
         [
-          480.8,
+          478.9,
           "Varus"
         ]
       ]
@@ -424,10 +424,10 @@
       "track": 25,
       "slug": "ch25-the-beach",
       "title": "Chapter Twenty-Five: The Beach",
-      "duration": 2908,
-      "bytes": 23353449,
-      "sha256": "7b5f052e0ba9b283ba61ef0e299111f69ad05981111dbd7313f1bad691bb1811",
-      "url": "https://audio.insularimperium.com/book3/v/7b5f052e/ch25-the-beach.mp3",
+      "duration": 2905,
+      "bytes": 23330409,
+      "sha256": "f7e3818ab7ea2c4855091cb890bf6819dc8102908fb8dcad398afa01c06f3d11",
+      "url": "https://audio.insularimperium.com/book3/v/f7e3818a/ch25-the-beach.mp3",
       "firstPublished": "2026-11-26",
       "pov": [
         [
@@ -440,10 +440,10 @@
       "track": 26,
       "slug": "ch26-the-bells",
       "title": "Chapter Twenty-Six: The Bells",
-      "duration": 3070,
-      "bytes": 24645992,
-      "sha256": "1fa4a7c1653d17f764493e0472fe7cb7f0a572f27eb37f136bdb69723748e702",
-      "url": "https://audio.insularimperium.com/book3/v/1fa4a7c1/ch26-the-bells.mp3",
+      "duration": 3057,
+      "bytes": 24543080,
+      "sha256": "71872168bc7cecf18621c1c44f12f23a5bd3b079f14fb477cc52ea3afa662283",
+      "url": "https://audio.insularimperium.com/book3/v/71872168/ch26-the-bells.mp3",
       "firstPublished": "2026-11-27",
       "pov": [
         [
@@ -456,10 +456,10 @@
       "track": 27,
       "slug": "ch27-the-argument",
       "title": "Chapter Twenty-Seven: The Argument",
-      "duration": 3320,
-      "bytes": 26652205,
-      "sha256": "2bb420c5a8150e03f1f2187a8fe2d017a9cfc98a1d4e31afcc7de5a63a796d9f",
-      "url": "https://audio.insularimperium.com/book3/v/2bb420c5/ch27-the-argument.mp3",
+      "duration": 3311,
+      "bytes": 26578285,
+      "sha256": "d164a8d5151feee9acd58548f113810c1a4c62e0641a97b41d250899c0e06ff2",
+      "url": "https://audio.insularimperium.com/book3/v/d164a8d5/ch27-the-argument.mp3",
       "firstPublished": "2026-11-28",
       "pov": [
         [
@@ -472,10 +472,10 @@
       "track": 28,
       "slug": "ch28-the-dawning-crown",
       "title": "Chapter Twenty-Eight: The Dawning Crown",
-      "duration": 4247,
-      "bytes": 34066482,
-      "sha256": "022faf3528aadb9767343f886909984ff80fedbba90282c8b8065f66fa8a8e50",
-      "url": "https://audio.insularimperium.com/book3/v/022faf35/ch28-the-dawning-crown.mp3",
+      "duration": 4225,
+      "bytes": 33886770,
+      "sha256": "c4938d28ffdc7198fbda251f61034f1c69de1c43233d484d65ebc3a055612bf6",
+      "url": "https://audio.insularimperium.com/book3/v/c4938d28/ch28-the-dawning-crown.mp3",
       "firstPublished": "2026-11-28",
       "pov": [
         [
@@ -488,10 +488,10 @@
       "track": 29,
       "slug": "ch29-the-calm",
       "title": "Chapter Twenty-Nine: The Calm",
-      "duration": 3775,
-      "bytes": 30291176,
-      "sha256": "51058a6e03033bc7a97e4b91a4f565bb3f8f999a2feb9d1ecf5794436c3e3200",
-      "url": "https://audio.insularimperium.com/book3/v/51058a6e/ch29-the-calm.mp3",
+      "duration": 3806,
+      "bytes": 30537512,
+      "sha256": "f659bf2fb5e7ae8ac1b2270b4eb7052fac4e4aa8c90e1bec501de233f9aa2c00",
+      "url": "https://audio.insularimperium.com/book3/v/f659bf2f/ch29-the-calm.mp3",
       "firstPublished": "2026-11-30",
       "pov": [
         [
@@ -508,10 +508,10 @@
       "track": 30,
       "slug": "ch30-the-kings-table",
       "title": "Chapter Thirty: The King's Table",
-      "duration": 3533,
-      "bytes": 28351019,
-      "sha256": "4f283fae77b1c9aaf238f5bfae81ec15722639d8e74200c13b7edf8bf7b28fe7",
-      "url": "https://audio.insularimperium.com/book3/v/4f283fae/ch30-the-kings-table.mp3",
+      "duration": 3566,
+      "bytes": 28615979,
+      "sha256": "ed94a0b503b2a5ae10b0ba946d8f838ee565c9c9cc0acf0962ebd1766869a491",
+      "url": "https://audio.insularimperium.com/book3/v/ed94a0b5/ch30-the-kings-table.mp3",
       "firstPublished": "2026-12-01",
       "pov": [
         [
@@ -519,39 +519,39 @@
           "Marcus"
         ],
         [
-          219.1,
+          221.3,
           "Alana"
         ],
         [
-          1521.2,
+          1536.3,
           "Marcus"
         ],
         [
-          1845.2,
+          1882.7,
           "Gaius"
         ],
         [
-          2061.7,
+          2111.7,
           "Felix"
         ],
         [
-          2287,
+          2311.7,
           "Rusca"
         ],
         [
-          2531.8,
+          2556.5,
           "Domitia"
         ],
         [
-          2786.1,
+          2810.8,
           "Rufo"
         ],
         [
-          2951.5,
+          2976.2,
           "Valeria"
         ],
         [
-          3154.5,
+          3187.6,
           "Alana"
         ]
       ]

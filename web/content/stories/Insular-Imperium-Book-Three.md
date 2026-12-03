@@ -17373,6 +17373,12 @@ Alana turned the day-book to the light. Under the rule of Lucan's form was a lin
 
 "*Kill what lives,*" said Kolbrand. "That was his word, on every one his clerks stood up." He looked along the tiers: the halls in their steel, the wood, the clans packed close on their bench, the cohort up to the brackets, every one of them breathing. "And here we sit."
 
+A man at the back of the north shore's line spoke without being asked. "My children ate," he said. "Every winter. Under him."
+
+Nobody answered him.
+
+After a while he said, "Murder," and the woman beside him put her hand on his arm.
+
 "Then say what it was," said Marcus. "The halls first."
 
 "Murder," said Kolbrand.
@@ -17577,7 +17583,7 @@ It was her father's question. Lord Mela put it every evening at lamp-lighting at
 
 "I'm eating," said the king, and the cohort's end of the table laughed, because every one of them had been asked.
 
-Gaius did not laugh. He was looking at her, at the candle on the side of her face and her hair put up in a way that was not going to last the evening, and thinking of Corvus on the night of the feast, when she had come down the cohort's line in Tappo's red cap, dancing, from man to man, until she came to him. He had said the only thing in his head, which was that his dreams just kept coming true. The cohort had not let him forget it. He had not wanted them to.
+Gaius did not laugh. He was looking at her, at the candle on the side of her face and her hair put up in a way that was not going to last the evening, and thinking of Corvus on the night of the feast, when she had come down the cohort's line in Tappo's red cap, dancing, from man to man, until she came to him, and took both his hands, and said that her dreams just kept coming true. He had asked her which. She had said this one. He had not forgotten it, and he did not mean to.
 
 "And Gaius," said the king, "who built me a gate at Cyrene with a thief's name in the mortar."
 

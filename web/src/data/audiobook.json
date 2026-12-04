@@ -20,10 +20,10 @@
       "track": 2,
       "slug": "ch02-the-eulogy",
       "title": "Chapter Two: The Eulogy",
-      "duration": 2048,
-      "bytes": 16474852,
-      "sha256": "4d5aa027ede765af9b4d5a82ec0c1446dc1c89547da6ac7fceb5343d444cc606",
-      "url": "https://audio.insularimperium.com/v/4d5aa027/ch02-the-eulogy.mp3",
+      "duration": 1949,
+      "bytes": 15679972,
+      "sha256": "021e932833e3b82f36a104536a964e1f455127f5ad7eebea1d645ed842718d80",
+      "url": "https://audio.insularimperium.com/v/021e9328/ch02-the-eulogy.mp3",
       "firstPublished": "2026-10-17",
       "pov": [
         [
@@ -35,7 +35,7 @@
           "Roderic"
         ],
         [
-          1249.4,
+          1216.4,
           "Alana"
         ]
       ]
@@ -44,10 +44,10 @@
       "track": 3,
       "slug": "ch03-the-clemency",
       "title": "Chapter Three: The Clemency",
-      "duration": 2313,
-      "bytes": 18597224,
-      "sha256": "37e67f1355409d10aab062bf2b2ba68a202aae6601884d11c733e4d954ee5ca1",
-      "url": "https://audio.insularimperium.com/v/37e67f13/ch03-the-clemency.mp3",
+      "duration": 1987,
+      "bytes": 15984680,
+      "sha256": "82935e38ba21bce770e26ca5c815787523bdf5b334873e99e42ff8aaa34105ba",
+      "url": "https://audio.insularimperium.com/v/82935e38/ch03-the-clemency.mp3",
       "firstPublished": "2026-10-17",
       "pov": [
         [
@@ -55,23 +55,19 @@
           "Marcus"
         ],
         [
-          1603.5,
+          1590,
           "Roderic"
         ],
         [
-          1706,
-          "Felix"
-        ],
-        [
-          1890.5,
+          1692.5,
           "Alana"
         ],
         [
-          2079.2,
+          1832.3,
           "Nerva"
         ],
         [
-          2179.9,
+          1884.4,
           "Marcus"
         ]
       ]

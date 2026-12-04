@@ -209,13 +209,13 @@ Marcus looked up at him. "Did he stand in this one? I don't remember seeing his 
 
 Roderic had time to think, quite clearly, *Well, that's done it,* and then Marcus came over the table.
 
-He went straight through it, cups and trenchers and a roasted goose flying up around him, and his shoulder took Ursus under the ribs like a ram taking a gate. Drunk or not, he moved like a hunting cat. Three years of wine had not yet got at the frame Roderic had built in the yard: the long legs and the lean hard waist, the shoulders that had filled out at eighteen and stayed, the quick heavy hands of a swordsman. They went down together in a crash of benches. The hall erupted. Women shrieked. Somebody's dog fled under the high table with the goose.
+He went straight through it, cups and trenchers and a roasted goose flying up around him, and his shoulder took Ursus under the ribs like a ram taking a gate. Drunk or not, he moved like a hunting cat, all long legs and swordsman's shoulders, the frame Roderic had built in the yard. They went down together in a crash of benches. The hall erupted. Women shrieked. Somebody's dog fled under the high table with the goose.
 
 The other nine came in.
 
 Roderic sighed, set down his cup, and stood.
 
-He came up off the bench the way a bull gets up out of a field, all of a piece and without hurry: a big man, a head taller than any of Varro's young knights, deep through the chest and thick through the shoulder, with the heavy wrists of a man who had swung a cavalry sword for thirty years, and the mourning black stretched over muscle the years had made harder rather than softer. His back reminded him, as it did every winter, of the Tharsian halberd that had found it on the Long Field nineteen years ago. He paid it no mind. He had fought with worse backs and less reason.
+He came up off the bench all of a piece and without hurry, a head taller than any of Varro's young knights, the mourning black stretched over muscle the years had made harder rather than softer. His back reminded him, as it did every winter, of the Tharsian halberd that had found it on the Long Field nineteen years ago. He paid it no mind. He had fought with worse backs and less reason.
 
 The first knight to reach him was young and fast and stupid, and came in with both fists high. Roderic took the bench beside him by one end and swung it, low and flat, like a scythe through wheat. It took the young knight across both shins and he went over it face-first into the rushes. Two.
 
@@ -303,7 +303,7 @@ Marcus had gone very still.
 
 He wiped it with the back of his hand and only spread it. Roderic watched the boy's face and saw, with a small sour pleasure, that he was remembering.
 
-Roderic remembered too. The summer the Corvus delegation had come to court, when the war was still a rumor and the academy still stood. A girl of fifteen with ink on her hands even then, following the second prince through the gardens with a book under her arm, laughing too loudly at his jokes. A sonnet, and what he had done with it at the high table. And a Midwinter, three years after, when she had crossed the whole length of the Lesser Hall to stand before him with her chin up like a banner over a wall, and he had looked straight through her. Roderic had seen the girl walk back across that floor. He had seen soldiers walk back from worse with straighter shoulders, but not many.
+Roderic remembered too. The summer the Corvus delegation had come to court, when the war was still a rumor and the academy still stood. A girl of fifteen with ink on her hands even then, following the second prince through the gardens. A sonnet, and what he had done with it at the high table. And a Midwinter, three years after, that Roderic would as soon forget on the boy's behalf.
 
 It had been nothing, to Marcus. That was the thing about princes. They broke a dozen small things a day and never heard any of them land.
 
@@ -365,7 +365,7 @@ It was a long way to the Fishmarket Steps, and she walked it, because there was 
 
 She had not meant to speak.
 
-That was the part she turned over, crossing the Bridge of Lamps with the black water smoking underneath. She had gone to the funeral because the refugees always went to the funerals. The council liked to see them there, behind the pillars, grateful. She had gone to the feast because the feast had meat, and the refugees behind the pillars got the ends of the geese and whatever the dogs left of the mutton. She had stood behind the screen with the cooks because it was warm, and because from behind the screen she could watch the hall without the hall watching her, which was the only way she could bear to be in that room at all.
+That was the part she turned over, crossing the Bridge of Lamps with the black water smoking underneath. She had stood behind the screen with the cooks because from there she could watch the hall without the hall watching her, which was the only way she could bear to be in that room at all.
 
 It was the same room. That was the trouble. The same long tables. The same two fires. Eight years and a war and a burned library, and they had not even moved the benches.
 
@@ -405,15 +405,11 @@ He had come over the table like a storm coming over a seawall. She had watched i
 
 That was the worst of the three, and therefore, by every rule of evidence she had ever been taught, the likeliest.
 
-None of them gave her any comfort. She turned them over one after another like stones on a beach, hoping for something living underneath, and under every one there was only wet sand.
-
 When she was fifteen she had built a whole life for him in her head. She was ashamed of how detailed it had been. A house on the cliffs at Corvus with a library on the ground floor and the sea on three sides. Him reading at the window. Her correcting his grammar. Children with ink on their hands. She had furnished the rooms. She had chosen the curtains, gods help her, in that same violet.
 
 The house was ash now. The cliffs were Tharsian. The library was a black hole in the ground with a spire growing out of it.
 
 And she was going with him after all. Not to the house on the cliffs. To Cyrene, on a prison ship, with a cohort of thieves and an old general and a manservant packing for four, to walk into the dark behind the drowned and not come back.
-
-*I used to dream of a life with him,* she thought. *Now I get to share his nightmare instead. The last one. The one he doesn't wake from.*
 
 She laughed, once, out loud, on the empty bridge. It came out of her like something breaking and it frightened a gull off the rail.
 
@@ -443,9 +439,7 @@ She had known her. That was why she had never opened the trunk.
 
 Her hands had begun again. She took the right one off the lid and looked at it in the candlelight. Ink in the creases of the knuckles. Ink under the nails. A small white burn across the ball of the thumb from the night she had tested, on a drowned thing in a ditch at Hollowmere, whether lamp oil and a particular rune together would do what lamp oil alone would not. (It had. Mostly. She would want a great deal more oil.)
 
-*Afraid,* she wrote in her head, in the neat hand she used for observations. *Subject is afraid. Not of Cyrene. Cyrene is arithmetic. Of the boat, possibly. Of the long nights on the boat, with nothing to do but think, and the trunk under the bench, and the prince three oars away with his split knuckles and his face like a bill come due.*
-
-*Correction.* She frowned at the candle. *Of being on the boat and being useless. Of all of it, everything she has carried out of the fire, coming to nothing on a beach because she was too careful. That is the fear. Note it, and go on.*
+*Afraid,* she wrote in her head, in the neat hand she used for observations. *Subject is afraid. Not of Cyrene. Cyrene is arithmetic.*
 
 She got up. Her knees cracked like an old man's; the cold had got into her on the hill. Somewhere down the Steps a dog was barking at the fog, and beyond the dog the hammering on the quays went on and on, steady as a heart, the sound of the king building her a boat to die in.
 
@@ -475,7 +469,7 @@ He had lain on his bed in the dark with his boots on and watched the shutter go 
 
 *Let it hum.*
 
-The quay smelled of tar and fish-guts and the sulphur rising off the warm harbor water, which steamed in the cold so that the whole of the Lower Harbor seemed to be quietly on fire. Gulls stood on the bollards with their feathers fluffed and their eyes shut. Out past the moles, where the warm water ended, the Grey stood up off the sea like a wall of wet wool, and somewhere inside it the morning was happening to somebody else.
+Out past the moles, where the warm water ended, the Grey stood up off the sea like a wall of wet wool, and somewhere inside it the morning was happening to somebody else.
 
 "Two hundred and twelve," said the warden.
 
@@ -789,37 +783,9 @@ Nobody stopped him. He went forward along the rail, walking very straight, and t
 
 ---
 
-**FELIX**
-
-Felix had been sick twice, discreetly, over the lee side, and was fairly sure he had a third in him.
-
-It was not the sea. He wished to be clear on that point, if only to himself. He had grown up on the Fishmarket Steps and been in boats since before he could walk. It was the *smell* of the ship, the old grain-sour, prison-sour, bilge-sour breath of her coming up through the gratings, and the noise from the waist, and the salt pork that the one-eyed giant with the baker's arms had somehow got boiling in the copper forward, which on any other day Felix would have called a kindness, and the fact that he had not eaten since the feast, and had not eaten much at the feast, with a whole roast goose going cold on the board, because he had been occupied in standing behind a screen watching his master throw a knight down a table.
-
-He stood half a pace behind Marcus and a little to the left, which was where he always stood. Close enough to catch a falling prince. Far enough not to be noticed doing it.
-
-The prince was not falling. That was the trouble. Felix did not know what to do with his hands when the prince was not falling. He had folded them. He had unfolded them. He had put them in his sleeves. He had taken them out again and found a loose thread at his cuff, which was now very much looser.
-
-*He might have left me behind.* The thought had sat in him all day like a stone in a shoe. *He didn't say "come." I packed, and I came, and he let me.*
-
-On the quay, when Marcus stood in front of that captain with his fists made, Felix had already been reaching, in his mind, for the cold water and the cloth and the apology to the turnkeys. And Marcus had opened his hands.
-
-Six years, and Felix had never once seen him do that. It frightened him more than the sea did.
-
-There was also, he could not help noticing, the matter of the lamp oil. Thirty-one casks. He had told the chandler they were for the king's own lamps, and that the king's steward would settle the account at the quarter. Neither of these things had been entirely untrue, if one counted the prince as the king's, and Cyrene as a sort of quarter. But the chandler had a brother in the harbor watch, and a long memory, and Felix had a feeling, somewhere low in his belly next to the third sickness, that if by some miracle any of them ever came home, the first thing waiting on the quay would not be a herald.
-
-*Technically,* he told himself, *we are not expected to come home.*
-
-It was not as comforting as it should have been.
-
-His stomach turned over. He swallowed hard. He looked at the prince's back, and at the lady's, and at the captain's, and at the place where the General had been.
-
-"I'll just—" Felix said, and gestured vaguely at the hatch. Nobody looked round. "The trunks. They'll want lashing."
-
-He went below, quickly, with his hand over his mouth.
-
----
-
 **ALANA**
+
+The servant had already gone below, green to the lips, with his hand over his mouth and some excuse about the trunks.
 
 The prince had a scar behind his left ear that she did not remember.
 
@@ -830,12 +796,6 @@ But he had turned his head to watch the General go, and there it was. Short and 
 *It is not in the notes,* she thought. *Because I stopped taking notes. That was the point.*
 
 She took her eyes off it. She put them on the sea, firmly, as she would have put a book back on a shelf. Her hands were cold in her sleeves, and the borrowed cloak smelled of somebody else's pipe, and the violet hem of her robe had gone black with wet and weighed on her ankles like a pair of fetters.
-
-Higher up it was worse, or better. Where the cloak gaped, the sleet had got into the silk and laid it against her like a second skin, cold as a slate, and printed the exact shape of her from the hip down. Corvus silk, the academy's last bolt, cut to be looked at once, in a house of learning that had since burned to the cellars. It had not been cut for sleet. It clung at every step and dragged at her knees, and she crossed the deck in it with the short careful stride of a woman wading, for an audience of sleet and one prince who was not looking.
-
-The trunk was below. In the stern cabin, under the bench, lashed down by the servant with knots she had checked and then retied. She could feel it there, under her feet, through the planking. She knew she could not. It was half a ship away and wrapped in oilcloth and iron. She could feel it all the same, the way one feels a person standing behind one in an empty room.
-
-*Paying attention.*
 
 The ship heeled. Her shoulder touched his.
 
@@ -853,23 +813,11 @@ She went down the ladder without waiting for an answer, and did not hold the rai
 
 **NERVA**
 
-When the woman had gone, the captain called a man from the waist to the steering oar.
-
-He was a thief, by his hands, and he had told Nerva at noon in a whisper that he had once rowed for the fishing fleets at Vessa before he took to other men's purses. Nerva had watched him row since and believed about half of it. Half was enough. He put the loom in the man's hands and set them where he wanted them and held them there a moment with his own, the way you'd show a child.
+When the woman had gone, the captain called a thief from the waist to the steering oar, a man who swore he had once rowed for the fishing fleets at Vessa, and set the man's hands on the loom where he wanted them.
 
 "North by the swell," he said. "Keep it on the left cheek. When it moves, you call me."
 
-"Where'll you be, Captain?"
-
-"Close."
-
-He did not look at the prince. He had felt the boy's eyes on the back of his neck all afternoon, the way you feel a lee shore before you see it. A man had a right to look.
-
-There was a flask in his coat, something harder than wine that the thief had pressed on him with great ceremony. He had not opened it. He put his hand on it through the wet wool and left it there.
-
-*Not from you.* Fair. Three years in the dark he had thought of what he might say to that face, and when it came he had said none of it.
-
-*I'd do it again.* He had not known he would say that until it was out. It was true. He wished it were not.
+He did not look at the prince. *Not from you.* Fair. Three years in the dark he had thought of what he might say to that face, and when it came he had said none of it.
 
 He went down the ladder with his chafed wrists stiff on the rails, and forward into the sleet, and stood by the mast alone, with his face to the north and his back to the stern, where the prince was.
 
@@ -890,8 +838,6 @@ He opened his left hand.
 The stone lay in his palm, honey-gold in all that grey, the only warm color for a mile in any direction. It turned. It pointed back over his shoulder, steady as a hound, at a city he could not see any more.
 
 *Home.*
-
-He thought of Titus on his bier with his hair combed. He thought of Roderic's back, held so straight it must have been hurting him. Of Felix's hand over his mouth. Of Alana's shoulder, and how fast she had taken it away. Of a captain standing alone by the mast with his face to the north, giving him the whole of the stern like a gift he had not asked for and could not give back. Of Decimus Rufo somewhere below in the stink of the waist, with his wrists bare, being sick into a bucket with the rest.
 
 Two hundred and twelve. Ninety-one. One.
 
